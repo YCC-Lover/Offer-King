@@ -10,14 +10,14 @@
 
 [简体中文](README.md) · [English](docs/i18n/en/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md)
 
-**[下载 Windows x64 安装包](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-Setup-2.7.0.exe)**　·　**[下载 Android 试用 APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-2.7.0-android-trial.apk)**
+**[Windows x64 下载](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-Setup-2.7.0.exe)**　·　**[安卓 APK 下载](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-2.7.0-android-trial.apk)**
 
 [2.7.0 候选试用版](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.7.0) · [下载与校验](docs/DOWNLOAD.md) · [第一次使用](docs/QUICKSTART.md) · [升级保留数据](docs/DOWNLOAD.md#upgrade) · [AI 配置](docs/AI-SETUP.md)
 
 </div>
 
 > [!IMPORTANT]
-> 本版为 **Pre-release**。Windows 安装包未正式签名，安卓为开发测试签名。Windows 真实首装、覆盖、卸载和安卓真机首装、覆盖、升级后 AI 配置可用性均**尚未验收**。旧用户先导出 JSON，保留附件原件；不要先卸载或清除数据。[已测与未测](docs/RELEASE-2.7.0.md#checks)
+> **2.7.0 为候选试用版**，请用上方直达链接，右侧 Latest 指向旧稳定版。Windows 安装包未正式签名，安卓为开发测试签名。Windows 真实首装、覆盖、卸载和安卓真机首装、覆盖、升级后 AI 配置可用性均**尚未验收**。旧用户先导出 JSON，保留附件原件；不要先卸载或清除数据。[已测与未测](docs/RELEASE-2.7.0.md#checks)
 
 [![Offer King 首页：下一场复试、七日安排和逾期、今天、未来七天待办](docs/images/23-today.png)](docs/QUICKSTART.md)
 

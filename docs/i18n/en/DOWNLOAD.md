@@ -23,13 +23,19 @@ No account or developer tools needed. Use the linked files, not GitHub's Source 
 
 ## Verify the download
 
-In the download folder, run the PowerShell line for your file. Compare the entire value with the EXE or APK row, not the Android signing certificate. A matching digest identifies the file; it isn't an independent security guarantee.
+In the download folder, run the PowerShell line for your file. Compare the entire value with the EXE or APK digest, not the Android signing certificate. A matching digest identifies the file; it isn't an independent security guarantee.
 
-| File | SHA-256 |
-| --- | --- |
-| EXE | `f8708eec0280af44f5df5668231186945f4938c59361c9094edb24bc22c3f7ba` |
-| APK | `3a9d2e43d12e4339a4276a127a201d64ce9cdea3a6d9ce1cd76e9729ac9c66d6` |
-| Android certificate | `fde52feb5504b0aae58de3856dc6902d6fa52b75af26f00ec0fe20cd347520ae` |
+**Windows EXE · SHA-256**
+
+`f8708eec0280af44f5df5668231186945f4938c59361c9094edb24bc22c3f7ba`
+
+**Android APK · SHA-256**
+
+`3a9d2e43d12e4339a4276a127a201d64ce9cdea3a6d9ce1cd76e9729ac9c66d6`
+
+**Android certificate · SHA-256**
+
+`fde52feb5504b0aae58de3856dc6902d6fa52b75af26f00ec0fe20cd347520ae`
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\Offer-King-Setup-2.7.0.exe"

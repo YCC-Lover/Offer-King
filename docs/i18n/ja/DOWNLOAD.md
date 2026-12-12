@@ -23,13 +23,19 @@ Windows 2.6.0、Android 2.6.1 などの対応版は「ヘルプ・アプリ情�
 
 ## ファイルを照合する
 
-ダウンロード先のフォルダーで、該当する PowerShell コマンドを実行します。証明書ではなく EXE または APK の行と全桁を比較してください。一致はファイルの同一性を示すもので、安全性の保証ではありません。
+ダウンロード先のフォルダーで、該当する PowerShell コマンドを実行します。証明書ではなく EXE または APK のハッシュと全桁を比較してください。一致はファイルの同一性を示すもので、安全性の保証ではありません。
 
-| ファイル | SHA-256 |
-| --- | --- |
-| EXE | `f8708eec0280af44f5df5668231186945f4938c59361c9094edb24bc22c3f7ba` |
-| APK | `3a9d2e43d12e4339a4276a127a201d64ce9cdea3a6d9ce1cd76e9729ac9c66d6` |
-| Android 署名証明書 | `fde52feb5504b0aae58de3856dc6902d6fa52b75af26f00ec0fe20cd347520ae` |
+**Windows EXE · SHA-256**
+
+`f8708eec0280af44f5df5668231186945f4938c59361c9094edb24bc22c3f7ba`
+
+**Android APK · SHA-256**
+
+`3a9d2e43d12e4339a4276a127a201d64ce9cdea3a6d9ce1cd76e9729ac9c66d6`
+
+**Android 署名証明書 · SHA-256**
+
+`fde52feb5504b0aae58de3856dc6902d6fa52b75af26f00ec0fe20cd347520ae`
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\Offer-King-Setup-2.7.0.exe"

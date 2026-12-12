@@ -6,10 +6,17 @@
 
 **候选试用版（Pre-release）**，2026-12-13（北京时间）。不设试用到期时间，不要求 Offer King 账号，基础功能不需要 AI 或开发工具。每台设备独立保存。
 
-| 设备 | 点击下载 | 文件大小 | 发布状态 |
-| --- | --- | ---: | --- |
-| Windows 10 / 11 x64 | [Offer-King-Setup-2.7.0.exe](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-Setup-2.7.0.exe) | 112,141,897 字节 | NSIS，未正式数字签名 |
-| Android | [Offer-King-2.7.0-android-trial.apk](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-2.7.0-android-trial.apk) | 33,762,711 字节 | 开发测试签名，最低 SDK 24，目标 SDK 36 |
+### [下载 Windows x64 安装包（EXE）](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-Setup-2.7.0.exe)
+
+Windows 10 / 11 x64 · 约 107 MiB · 未正式签名
+
+文件名：`Offer-King-Setup-2.7.0.exe`（112,141,897 字节）
+
+### [下载 Android 试用版（APK）](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-2.7.0-android-trial.apk)
+
+最低 SDK 24 · 目标 SDK 36 · 约 32 MiB · 开发测试签名
+
+文件名：`Offer-King-2.7.0-android-trial.apk`（33,762,711 字节）
 
 **[打开 2.7.0 官方发布页](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.7.0)** · [离线指南](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/START-HERE.md) · [SHA-256 清单](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/SHA256SUMS.txt) · [验证报告](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/TEST-RESULTS.md) · [报告 JSON](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/TEST-RESULTS.json)
 
@@ -18,7 +25,7 @@
 
 ## 第一次下载
 
-1. 按上表点对应的文件。也可打开发布页，展开 **Assets**，选结尾为 `.exe` 或 `-android-trial.apk` 的文件。无需登录 GitHub。不要用 GitHub 的 `Source code` 压缩包安装，它仅是公开说明仓库的快照。
+1. 点击上面对应平台的下载链接。也可打开发布页，展开 **Assets**，选结尾为 `.exe` 或 `-android-trial.apk` 的文件。无需登录 GitHub。不要用 GitHub 的 `Source code` 压缩包安装，它仅是公开说明仓库的快照。
 2. 核对来源、文件名和[校验值](#verify)。Windows 可能显示未知发布者；安卓可能提示来源或开发签名。遇到无法确认的警告请停止，**不要关闭系统安全防护**。
 3. Windows 运行 EXE，按向导安装；安卓在手机下载 APK，由系统安装界面确认。若系统不允许，保留原状态并[反馈](../CONTRIBUTING.md)。目前没有 macOS、iPhone、iPad 或 Linux 安装包。
 4. 第一次启动先用虚构岗位练习：[复制三行 → 预览 → 保存 → 关掉重开](QUICKSTART.md#paste)。不要一开始就输入敏感信息。想试 AI 时再按[配置指南](AI-SETUP.md)设置自己的服务。
@@ -29,11 +36,9 @@
 
 **不要先卸载。** 先在旧版「设置与备份 → 数据备份」手动导出 JSON，确认文件已保存到应用目录以外的安全位置。另存附件原件，确认可从自己的服务商账户重新取得或更换密钥。JSON **不含密钥、模型配置或附件原件**。
 
-| 现有版本 | 怎么升级 | 为什么这样做 |
-| --- | --- | --- |
-| Windows 2.6.0 或更早 | 保存修改、正常退出，在同一 Windows 账户运行上面的 EXE，保留原安装位置和用户数据。 | 继续沿用原应用身份与存储。已用隔离合成资料验证 2.6.0 打包程序到 2.7.0 的同目录读取，未实测安装向导覆盖。 |
-| 安卓 2.6.1 | 从更新提醒或上方链接下载新 APK，在原 App 上选择「更新」。 | 和上版的包名、开发证书一致，设计为原位保留本机数据库和密钥配置。 |
-| 安卓 2.6.0 及更早试用版 | 手动下载本版 APK；系统确认能原位「更新」才继续，无需把 2.6.1 当必经步骤。 | 较早版本不能识别试用 APK 更新。只有原安装身份和签名兼容才可能覆盖。 |
+- **Windows 2.6.0 或更早：** 保存修改、正常退出，在同一 Windows 账户运行 EXE，保留原安装位置和用户数据。已用隔离合成资料验证 2.6.0 打包程序到 2.7.0 的同目录读取，未实测安装向导覆盖。
+- **安卓 2.6.1：** 从更新提醒或本页下载新 APK，在原 App 上选择「更新」。包名和开发证书与上版相同，设计为原位保留本机数据库和密钥配置。
+- **安卓 2.6.0 及更早试用版：** 手动下载本版 APK。旧版不能识别试用 APK 更新；当原安装身份和签名兼容、系统确认能原位「更新」时才继续，无需把 2.6.1 当必经步骤。
 
 若安卓提示签名冲突、版本降级、要求卸载或清除数据，**立即停止并保留旧版**。换手机、换系统账号、清除应用数据或卸载都可能使本机密钥和记录不可用。不要为了升级重填或重置已保存的密钥。
 

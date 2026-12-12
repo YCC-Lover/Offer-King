@@ -23,13 +23,19 @@ Windows 2.6.0 및 Android 2.6.1 등 지원 버전은 **도움말 및 정보**에
 
 ## 다운로드 파일 확인
 
-다운로드 폴더에서 해당 파일의 PowerShell 명령 한 줄을 실행하세요. 인증서가 아니라 EXE 또는 APK 행의 값 전체와 비교하세요. 일치는 파일이 같다는 뜻이며 보안을 보증하지 않습니다.
+다운로드 폴더에서 해당 파일의 PowerShell 명령 한 줄을 실행하세요. 인증서가 아니라 EXE 또는 APK의 해시 전체와 비교하세요. 일치는 파일이 같다는 뜻이며 보안을 보증하지 않습니다.
 
-| 파일 | SHA-256 |
-| --- | --- |
-| EXE | `f8708eec0280af44f5df5668231186945f4938c59361c9094edb24bc22c3f7ba` |
-| APK | `3a9d2e43d12e4339a4276a127a201d64ce9cdea3a6d9ce1cd76e9729ac9c66d6` |
-| Android 서명 인증서 | `fde52feb5504b0aae58de3856dc6902d6fa52b75af26f00ec0fe20cd347520ae` |
+**Windows EXE · SHA-256**
+
+`f8708eec0280af44f5df5668231186945f4938c59361c9094edb24bc22c3f7ba`
+
+**Android APK · SHA-256**
+
+`3a9d2e43d12e4339a4276a127a201d64ce9cdea3a6d9ce1cd76e9729ac9c66d6`
+
+**Android 서명 인증서 · SHA-256**
+
+`fde52feb5504b0aae58de3856dc6902d6fa52b75af26f00ec0fe20cd347520ae`
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\Offer-King-Setup-2.7.0.exe"
