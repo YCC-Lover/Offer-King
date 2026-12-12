@@ -1,60 +1,22 @@
-# Offer King 文档中心
+# Offer King 使用中心
 
-[简体中文](../README.md) · [English](i18n/en/README.md) · [日本語](i18n/ja/README.md) · [한국어](i18n/ko/README.md)
+[首页](../README.md) · [English](i18n/en/README.md) · [日本語](i18n/ja/README.md) · [한국어](i18n/ko/README.md)
 
-[项目首页](../README.md) · [下载中心](DOWNLOAD.md) · [功能与界面导览](FEATURES.md)
+**当前候选试用版 2.7.0**　[Windows x64](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-Setup-2.7.0.exe) · [Android APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-2.7.0-android-trial.apk) · [下载与安全说明](DOWNLOAD.md)
 
-**先解决你现在要做的事，不用一次学会所有功能。** 本地记录与比较不需要应用账号或 AI；英语、日语、韩语各自提供首页、下载和 AI 指南，详细操作图文目前以中文为主。
+Windows 未正式签名、安卓使用开发测试签名。真实安装与安卓真机尚未验收。升级前请先导出 JSON，保留附件原件和原安装。
 
-> [!IMPORTANT]
-> **当前提供安卓 2.6.1 与 Windows 2.6.0 候选试用版。** 安卓使用开发测试签名；Windows 未正式签名。安卓真机首装／覆盖安装与真实 Windows 首装／覆盖／卸载仍未验收。先备份，不因签名冲突直接卸载。[2.6.1 验证范围](RELEASE-2.6.1.md#已验证与尚未验收)
+## 我现在想做什么？
 
-## 第一次来：三个入口就够了
-
-1. **想先看看值不值得用：** [功能与界面导览](FEATURES.md)，了解投递跟进、公司决策与本地工具。截图逐张标注来源版本与合成资料，不冒充本轮安卓实拍。
-2. **准备下载试用：** [下载中心](DOWNLOAD.md)提供双平台文件、签名边界、校验及[五项试用检查](DOWNLOAD.md#试用时先检查这五件事)；无需开发工具，下载无需 GitHub 账号。
-3. **已经能打开：** 用一条虚构投递练习“录入 → 保存 → 关闭重开 → 备份”，再按需阅读[图文上手](QUICKSTART.md)。桌面截图不等于手机界面验收。
-
-朋友各自在自己的设备开始；手机与电脑不自动同步，也不会共享你的记录或密钥。
-
-## 按当前任务查找
-
-| 你现在想做什么 | 直接打开 |
+| 任务 | 指引 |
 | --- | --- |
-| 安卓升级并接收未来新版提醒 | [2.6.1 更新说明](RELEASE-2.6.1.md) · [覆盖升级步骤](QUICKSTART.md#安卓-261先手动更新一次之后接收新版提醒)；2.6.0 及更早试用包需先手动更新一次 |
-| 快速找到岗位、少翻几屏 | [2.6.0 效率工具](QUICKSTART.md#260-日常效率工具)：本机查找、看板／列表、常用视图与快速跟进 |
-| 建立第一条投递，安排下一步 | [录入岗位](QUICKSTART.md#2-建立第一条投递) · [事项与提醒](QUICKSTART.md#3-让下一步有着落) |
-| 少手填一点招聘资料 | [本机规则识别](AI-SETUP.md#本机规则识别无需配置-ai)：无需模型、网络或费用，先预览再填空白 |
-| 让模型理解已有招聘原文 | [AI 原文提取](AI-SETUP.md#新方式粘贴招聘原文)：配置岗位模型，不要求搜索密钥；云端会发送粘贴文字 |
-| 联网补全公司与岗位资料 | [AI 设置](AI-SETUP.md) · [自己的模型／Ollama](AI-SETUP.md#4-配置自己的模型)：普通模型和搜索分开配置 |
-| 比较待遇、公司与风险 | [薪酬口径](QUICKSTART.md#5-先把薪酬的口径填对) · [决策工具](FEATURES.md#2-待遇决策把数字和个人偏好分清楚) |
-| 算税前税后与五险一金 | [到手工资试算](QUICKSTART.md#到手工资先核对缴费参数再看结果)：中国大陆人民币估算，自选基数和比例 |
-| 换城市前看看现金预算 | [城市预算](QUICKSTART.md#6-为城市生活留一份预算) · [双 Offer PK](QUICKSTART.md#7-做一次属于自己的双-offer-pk) |
-| 调字体、主题或界面语言 | [显示与可读性](QUICKSTART.md#9-按你的习惯调整界面)；语言切换保留编辑内容，个人记录不自动翻译 |
-| 升级、换设备或做好备份 | [更新前备份](DOWNLOAD.md#已有记录先备份再升级) · [JSON 与附件边界](PRIVACY.md#4-备份和草稿有什么区别) |
-| 看到错误或教程看不懂 | [常见问题](FAQ.md) · [反馈指南](../CONTRIBUTING.md) · [私密安全反馈](../SECURITY.md) |
+| 第一次下载，不清楚选哪个文件 | [下载中心](DOWNLOAD.md) · [核对 SHA-256](DOWNLOAD.md#verify) |
+| 旧版升级、保留 AI 配置 | [原位升级](DOWNLOAD.md#upgrade) · [检查更新](DOWNLOAD.md#notice) |
+| 从表格搬来一批投递 | [可复制示例与列格式](QUICKSTART.md#paste) |
+| 安排面试、找出忘了跟进的岗位 | [七日安排与待办](QUICKSTART.md#schedule) · [准备与复盘](QUICKSTART.md#review) |
+| 比较收入、城市和公司 | [手把手比较两份 Offer](COMPARE.md) · [功能导览与决策工具](FEATURES.md#compare) |
+| 让模型帮忙整理招聘信息 | [先选路线](AI-SETUP.md) · [配置预设](AI-SETUP.md#start) · [自己的模型](AI-SETUP.md#models) · [检查失败](AI-SETUP.md#help) |
+| 换设备、导出或恢复 | [操作步骤](QUICKSTART.md#backup) · [哪些内容不进备份](PRIVACY.md#backup) |
+| 遇到问题，想反馈 | [常见问题](FAQ.md) · [试用反馈](../CONTRIBUTING.md) · [私密安全报告](../SECURITY.md) |
 
-## AI 可以以后再配
-
-三条路线不要混淆：
-
-- **本机规则识别：** 不调用模型、不联网，不需要密钥。
-- **AI 原文提取：** 用模型分析你已经有的文字，不等于联网核实。
-- **联网补全／调研：** 使用对应的模型与搜索路线，核对来源和时间，再采纳到草稿、明确保存。
-
-安装包不含共享 API Key。“免费 AI 起步”需要自己的服务账户，额度、收费和可用性由服务商决定；连接测试也可能消耗额度。自动调研默认关闭，手机 localhost 指手机自己，不是电脑。[四语 AI 指南](AI-SETUP.md)
-
-## 版本、数据和项目边界
-
-- **当前候选：** [安卓 2.6.1 更新提醒与验收范围](RELEASE-2.6.1.md)；Windows 继续使用 [2.6.0 功能与已测／未测说明](RELEASE-2.6.0.md)。[更新记录](../CHANGELOG.md)保留历史变化，[路线图](../ROADMAP.md)不代表发布日期承诺。
-- **数据与隐私：** [资料保存、联网范围与密钥](PRIVACY.md)。普通记录与 JSON 不是加密保险箱；恢复草稿不替代独立备份，附件原文件与设备文档授权不随 JSON 迁移。
-- **更新方式：** Windows 2.6.0、安卓 2.6.1 均可前台自动／手动检查，只打开官方发布页，不自动下载或安装。安卓 2.6.0 及更早试用包需先手动更新到 2.6.1；未来试用包提醒遵循候选开关与忽略设置。更新检查不读取 AI 密钥。
-- **许可与截图：** [闭源使用许可](../LICENSE.md) · [第三方声明](../THIRD-PARTY-NOTICES.txt) · [真实截图来源](images/README.md)。公开仓库提供分发、文档与反馈，不提供 App 源码；`Source code` ZIP 不是安装包。
-
-## 分享与反馈
-
-给朋友分享[项目首页](../README.md)、[下载中心](DOWNLOAD.md)和[AI 指南](AI-SETUP.md)即可，不要分享个人数据目录、完整求职备份或密钥。各设备从独立资料开始，无云同步或多人协作。
-
-公开 Issue 需要 GitHub 账号，下载和 App 本地功能不需要。中／英／日／韩反馈均欢迎；请提供版本、系统、步骤与期望／实际结果，先遮住联系方式、真实薪酬、私人路径和密钥。[选择反馈入口](../CONTRIBUTING.md)
-
-文档更新：2026-10-24。
+[本版说明](RELEASE-2.7.0.md) · [历史更新记录](../CHANGELOG.md) · [所有发布](https://github.com/YCC-Lover/Offer-King/releases) · [整理中的改进方向](../ROADMAP.md) · [许可](../LICENSE.md)
