@@ -1,29 +1,29 @@
-# 下载与升级 · Offer King 2.8.0
+# 下载与升级 · Offer King 2.9.0
 
 [简体中文](DOWNLOAD.md) · [English](i18n/en/DOWNLOAD.md) · [日本語](i18n/ja/DOWNLOAD.md) · [한국어](i18n/ko/DOWNLOAD.md)
 
-[首页](../README.md) · [第一次安装](#first) · [保留数据升级](#upgrade) · [检查更新](#notice) · [核对文件](#verify) · [AI 设置](AI-SETUP.md)
+[官网](https://offer-king-careers.actualelephant1.chatgpt.site/#download) · [项目首页](../README.md) · [第一次安装](#first) · [保留数据升级](#upgrade) · [检查更新](#notice) · [核对文件](#verify) · [AI 设置](AI-SETUP.md)
 
 **2026-12-26 · 候选试用版（Pre-release）**。无需登录 GitHub 或注册应用账号，不需要 Node、JDK 或 AI 密钥。一个设备选一个包。
 
-### [Windows x64 · 下载 EXE](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-Setup-2.8.0.exe)
+### [Windows x64 · 下载 EXE](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-Setup-2.9.0.exe)
 
 Windows 10 / 11 x64 · 约 107 MiB · NSIS 安装包，未正式签名。
 
-### [安卓 · 下载 APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-android-trial.apk)
+### [安卓 · 下载 APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-android-trial.apk)
 
-最低 SDK 24，目标 36 · 约 32 MiB · 通用 APK，沿用 2.7.0 开发测试签名。
+最低 SDK 24，目标 36 · 约 32 MiB · 通用 APK，沿用 2.8.0 开发测试签名。
 
-[官方发布页与全部文件](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0) · [演示 MP4](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-Demo.mp4) · [离线指南](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/START-HERE.md) · [SHA-256 清单](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/SHA256SUMS.txt) · [验证报告](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/TEST-RESULTS.md) · [报告 JSON](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/TEST-RESULTS.json)
+[官方发布页与全部文件](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0) · [演示 MP4](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-Demo.mp4) · [离线指南](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/START-HERE.md) · [SHA-256 清单](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/SHA256SUMS.txt) · [验证报告](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/TEST-RESULTS.md) · [报告 JSON](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/TEST-RESULTS.json)
 
 > [!WARNING]
-> 真实 Windows 首装、覆盖安装及卸载，安卓真机首装、覆盖、文件授权和更新后 AI 配置可用性均未验收。不要把候选包当成重要资料的唯一副本。[验证范围与限制](RELEASE-2.8.0.md#checks)
+> 真实 Windows 首装、覆盖安装及卸载，安卓真机首装、覆盖、文件授权和更新后 AI 配置可用性均未验收。不要把候选包当成重要资料的唯一副本。[验证范围与限制](RELEASE-2.9.0.md#checks)
 
 <a id="first"></a>
 
 ## 第一次安装
 
-1. 用上方直达链接，或进入 [v2.8.0](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0) 的 **Assets**，选以 `.exe` 或 `-android-trial.apk` 结尾的文件。**Latest 可能是更早的稳定版**。不要下载 `Source code`：那是公开说明仓库的快照。暂不提供 macOS、iOS 或 Linux 安装包。
+1. 用上方直达链接，或进入 [v2.9.0](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0) 的 **Assets**，选以 `.exe` 或 `-android-trial.apk` 结尾的文件。**Latest 可能是更早的稳定版**。不要下载 `Source code`：那是公开说明仓库的快照。暂不提供 macOS、iOS 或 Linux 安装包。
 2. 核对文件名和[校验值](#verify)。Windows 可能显示未知发布者，安卓可能提示安装来源或开发签名。不能确认来源或系统阻止时请停止，不要关闭安全防护。
 3. Windows 运行 EXE 按向导安装；安卓在手机上打开 APK，由系统安装界面确认。首次使用从空记录开始。先用[虚构示例](QUICKSTART.md#paste)试一次，保存后关闭重开，确认记录可见。AI 可稍后[自行配置](AI-SETUP.md)。
 
@@ -35,19 +35,19 @@ Windows 10 / 11 x64 · 约 107 MiB · NSIS 安装包，未正式签名。
 
 ### Windows
 
-1. [检查更新](#notice)或[直接下载 2.8.0 EXE](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-Setup-2.8.0.exe)。保存并正常退出旧版。
+1. [检查更新](#notice)或[直接下载 2.9.0 EXE](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-Setup-2.9.0.exe)。保存并正常退出旧版。
 2. 在**同一 Windows 账户**中运行安装包，沿用原安装位置，拒绝清空用户数据的选项。
-3. 打开「帮助与关于」确认版本号。已用合成资料验证 2.7.0 和 2.8.0 **解包程序**共用隔离目录时的读取、写入和重启；没有实测安装向导覆盖。
+3. 打开「帮助与关于」确认版本号。已用合成资料验证 2.6.0、2.7.0、2.8.0 三版分别直接升级至 2.9.0 时，**解包程序**在各自隔离目录内读取原记录和两套模拟加密配置，保存更改后重启正常；没有实测安装向导覆盖。
 
 ### 安卓
 
-1. **2.6.1 和 2.7.0** 可用候选版提醒进入发布页；**2.6.0 及更早的试用版**不能识别试用 APK，请[手动下载新版](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-android-trial.apk)。原安装兼容时不需要中间版本。
-2. 在原设备、原用户空间打开 APK。只有系统提示对原应用进行 **「更新」** 时才继续。包名与开发测试证书和 2.7.0 相同，版本号更高。
+1. **2.6.1、2.7.0 和 2.8.0** 可用候选版提醒进入发布页；**2.6.0 及更早的试用版**不能识别试用 APK，请[手动下载新版](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-android-trial.apk)。原安装兼容时不需要中间版本。
+2. 在原设备、原用户空间打开 APK。只有系统提示对原应用进行 **「更新」** 时才继续。包名与开发测试证书和 2.8.0 相同，版本号更高。
 3. 若提示签名不一致、降级、需要先卸载或清空数据，**停止并保留旧版**。不要通过关闭系统防护或卸载来绕过提示。
 
 ### 升级后用这份清单复核
 
-- [ ] 「帮助与关于」显示 2.8.0，旧公司、岗位阶段、复盘、下一事项和个人评分还在。
+- [ ] 「帮助与关于」显示 2.9.0，旧公司、岗位阶段、复盘、下一事项和个人评分还在。
 - [ ] 抽查附件是否能打开。文件移动或安卓文档权限变化后可能需要重新关联。
 - [ ] 「设置与备份 → AI」显示原服务的配置状态。**正常原位升级的设计是保留本机记录和 AI 配置**，不是靠 JSON 恢复密钥。无需为升级而重置或公开密钥。
 
@@ -59,43 +59,36 @@ Windows 10 / 11 x64 · 约 107 MiB · NSIS 安装包，未正式签名。
 
 1. 支持候选检查的旧版（Windows 2.5.4 起、安卓试用版 2.6.1 起）打开 **帮助与关于 → 应用更新**。手机从「更多」进入。没有此入口就直接下载。
 2. 勾选 **同时接收候选试用版提醒**，点击 **检查更新**。如果以前忽略过这个版本，先恢复提醒。关闭自动检查时也可手动检查。
-3. 提示发现新版后，点「查看新版」→「打开官方发布页」，选择对应平台的安装包。旧版可能需要在帮助页向下滚动；2.8.0 的「查看新版」会直接定位到更新面板。
+3. 提示发现新版后，点「查看新版」→「打开官方发布页」，选择对应平台的安装包。旧版可能需要在帮助页向下滚动；2.8.0 起，「查看新版」会直接定位到更新面板。
 
-![2.8.0 更新面板：当前版本、手动检查、自动检查与候选提醒两个独立开关](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/42-update.png)
+![2.9.0 更新面板：当前版本、手动检查、自动检查与候选提醒两个独立开关](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/42-update.png)
 
-<details>
-<summary><strong>旧版用户看这里：Windows 2.7.0 实际收到的 2.8.0 提醒</strong></summary>
+**注意安装来源。** 若你装的是独立试装包或另一个签名的版本，它可能与原应用并存，不能以该包的数据目录或密钥状态判断升级是否成功。请保留原应用，核对资料后再决定下一步。
 
-![旧版 2.7.0 联网检查发现 2.8.0，同一页列出更新文件和打开官方发布页按钮](images/58-update-from-270.png)
-
-这是在隔离的 Windows 2.7.0 解包程序中手动检查的结果。核对了官方发布页的跳转目标，没有运行安装器。安卓旧版通过实际公开列表匹配测试，不代表已在手机上安装或收到提醒。
-
-</details>
-
-这是**前台查询，不是即时系统推送**。启用自动检查后，使用应用时最多每 24 小时自动检查一次。只访问官方仓库的公开版本信息，不发送求职记录、不调用 AI、不自动下载或安装。已经是 2.8.0、只看正式版、忽略该版本或 GitHub 网络不可用时可能没有提示。网络恢复后可以再试，或打开[指定发布页](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0)。
+这是**前台查询，不是即时系统推送**。启用自动检查后，使用应用时最多每 24 小时自动检查一次。只访问官方仓库的公开版本信息，不发送求职记录、不调用 AI、不自动下载或安装。已经是 2.9.0、只看正式版、忽略该版本或 GitHub 网络不可用时可能没有提示。网络恢复后可以再试，或打开[指定发布页](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0)。
 
 <a id="verify"></a>
 
 ## 安装前先核对
 
-文件大小：Windows EXE 为 112,154,957 字节，Android APK 为 33,778,935 字节。下载到 Windows 后，在文件所在文件夹打开 PowerShell，按实际下载的文件任选一行：
+文件大小：Windows EXE 为 112,172,928 字节，Android APK 为 33,853,871 字节。下载到 Windows 后，在文件所在文件夹打开 PowerShell，按实际下载的文件任选一行：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Offer-King-Setup-2.8.0.exe"
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Offer-King-2.8.0-android-trial.apk"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Offer-King-Setup-2.9.0.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Offer-King-2.9.0-android-trial.apk"
 ```
 
 逐字符比较，大小写不影响结果。手机也可以用可信的本地校验工具，或将安装包传到电脑校验。任何不匹配都请停止使用。文件哈希一致只说明文件匹配，不代表系统认证或真实安装验收。
 
 ```text
-598d0ee0a7eadae7fe01e990139367dbcf699e36fa56fc1547e2dd34f18b0042  Offer-King-Setup-2.8.0.exe
-a6969425fcd105f25423d8e20c88875cabd54c63abbf7a8b18ec519a9961358f  Offer-King-2.8.0-android-trial.apk
+66f68d1a3f512f50e6c737f87d3760f3c75ca880b88a72ff44707093b17520ff  Offer-King-Setup-2.9.0.exe
+498a808b66308e0046cc678daa37bb1fe654a543bb46c71d96bb8488447e278d  Offer-King-2.9.0-android-trial.apk
 ```
 
 <details>
 <summary>进阶核对：安卓开发签名，不是 APK 文件哈希</summary>
 
-包名 `com.offerflow.mobile`，versionCode `2008000`。证书 SHA-256 与 2.7.0 匹配：`fde52feb5504b0aae58de3856dc6902d6fa52b75af26f00ec0fe20cd347520ae`。这不是正式商店签名，不承诺将来能直接跨证书覆盖。
+包名 `com.offerflow.mobile`，versionCode `2009000`。证书 SHA-256 与 2.8.0 匹配：`fde52feb5504b0aae58de3856dc6902d6fa52b75af26f00ec0fe20cd347520ae`。这不是正式商店签名，不承诺将来能直接跨证书覆盖。
 
 </details>
 

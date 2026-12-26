@@ -1,4 +1,4 @@
-# AI setup · Offer King 2.8.0
+# AI setup · Offer King 2.9.0
 
 [简体中文](../../AI-SETUP.md) · [English](AI-SETUP.md) · [日本語](../ja/AI-SETUP.md) · [한국어](../ko/AI-SETUP.md)
 
@@ -24,7 +24,7 @@ No shared API key is included. If you are upgrading, check your existing provide
 3. Check the active job route. The local configuration check costs nothing. A live check uses test content and may cost credits; consent only if you want to make those requests. Check model output and search separately.
 4. Research one job manually, or opt in and save the automatic preference. It runs once after a single job is created, never while typing, importing a backup or pasting a table. Verify the company and sources, pay units and shared fields. Review or undo prefilled values and explicitly save. A failed request does not delete the job.
 
-![Where to check the active model and search source, in Chinese](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/38-ai.png)
+![Where to check the active model and search source, in Chinese](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/38-ai.png)
 
 ## Bring a model
 

@@ -2,7 +2,7 @@
 
 [简体中文](../../../README.md) · [English](../en/README.md) · [日本語](README.md) · [한국어](../ko/README.md)
 
-**[Windows x64 版](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-Setup-2.8.0.exe) · [Android 試用 APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-android-trial.apk) · [2.8.0 リリース候補版](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0)**
+**[Windows x64 版](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-Setup-2.9.0.exe) · [Android 試用 APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-android-trial.apk) · [2.9.0 リリース候補版](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0)**
 
 [ダウンロード・更新・照合](DOWNLOAD.md) · [AI の設定（任意）](AI-SETUP.md) · [フィードバック](../../../CONTRIBUTING.md)
 
@@ -10,11 +10,11 @@
 
 > Windows 版は未署名、APK は開発用署名です。Windows の実際の新規・上書きインストールとアンインストール、Android 実機での新規導入、更新、AI 設定の引き継ぎは未検証です。**更新前にバックアップを取り、先にアプリやデータを削除しないでください。**
 
-**[29 秒の操作デモをダウンロード（MP4）](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-Demo.mp4)**（音声なし・中国語字幕） · [更新通知](DOWNLOAD.md#updates)
+**[29 秒の操作デモをダウンロード（MP4）](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-Demo.mp4)**（音声なし・中国語字幕） · [更新通知](DOWNLOAD.md#updates)
 
-**2.8 の変更点：** ホームで日付を選ぶと、その日の予定が開きます。PC ではサイドバーを折りたたみ、小さな画面では必要なときだけ絞り込みを展開できます。2 件のオファーの比較と一覧表も切り替えられます。入力した記録は元の言語のままです。
+**[2.9 の変更点](https://offer-king-careers.actualelephant1.chatgpt.site/)**　紙のような白と墨色を基調に、選択中の日付や項目を朱色で示します。PC でもスマートフォンでも、ホームの上部で次の予定を確認できます。旧版はアンインストールせず、そのまま更新してください。ホームで日付を選ぶと、その日の予定が開きます。PC ではサイドバーを折りたたみ、小さな画面では必要なときだけ絞り込みを展開できます。2 件のオファーの比較と一覧表も切り替えられます。入力した記録は元の言語のままです。
 
-![日本語のホーム画面。応募データは架空の中国語の例](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/45-ja.png)
+![日本語のホーム画面。応募データは架空の中国語の例](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/45-ja.png)
 
 ## まずはこの3つを試す
 
@@ -31,8 +31,8 @@
 
 オファー比較や会社別の評価も利用できます。手取り試算は中国本土の制度が前提で、日本の給与計算には対応していません。表示言語を変えても入力した内容は変わりません。
 
-<img src="https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/48-phone-schedule.png" width="255" alt="スマートフォンの予定画面（中国語）">
+<img src="https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/48-phone-schedule.png" width="255" alt="スマートフォンの予定画面（中国語）">
 
-[図解ガイド（中国語）](../../QUICKSTART.md) · [検証範囲](../../RELEASE-2.8.0.md#checks) · [プライバシー（中国語）](../../PRIVACY.md) · [不具合の報告](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
+[図解ガイド（中国語）](../../QUICKSTART.md) · [検証範囲](../../RELEASE-2.9.0.md#checks) · [プライバシー（中国語）](../../PRIVACY.md) · [不具合の報告](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
 
 このリポジトリはガイドと試用版の配布用です。Source code はインストーラーではありません。友人にはバックアップや鍵ではなく、配布ページのリンクを共有してください。

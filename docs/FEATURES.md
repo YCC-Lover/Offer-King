@@ -18,16 +18,16 @@
 
 ### 在看板上推进一个岗位
 
-![各阶段可独立滚动，岗位卡片显示下一步](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/39-board.png)
+![各阶段可独立滚动，岗位卡片显示下一步](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/39-board.png)
 
 点公司与岗位名称附近的详情入口查看原记录，或用「快速跟进」更新下一事项。小窗口点侧栏的收起按钮，给卡片腾出空间。横向滚动切换可见阶段，纵向滚动浏览当前列。
 
 <details>
 <summary>查看岗位详情和公司库</summary>
 
-![岗位概览、流程记录和薪酬福利在同一详情内](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/56-detail.png)
+![岗位概览、流程记录和薪酬福利在同一详情内](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/56-detail.png)
 
-![公司库按公司集中管理多个岗位](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/40-companies.png)
+![公司库按公司集中管理多个岗位](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/40-companies.png)
 
 </details>
 
@@ -35,7 +35,7 @@
 
 ## 让下一步有日期
 
-![2.8.0 日程周历与决策截止](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/34-schedule.png)
+![2.9.0 日程周历与决策截止](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/34-schedule.png)
 
 - 首页给出下一项与未来七日概览；周历可切换上周、下周、当天和从今天起的七天。当天事项按自然日显示，Offer 截止按具体时刻提示。同一分钟有多项安排会标记。
 - 有内容没定日期，选「待安排时间」；连下一步也没写，选「还没定下一步」。「本周留痕」按周一至今的实际记录计数，不是面试成功率。
@@ -57,15 +57,15 @@
 | 两家都喜欢，怎么选？ | Offer 对比 | 对照两个岗位，调整个人权重，记录选择理由；结果是偏好参考，不替你作决定。 |
 
 <details>
-<summary>查看工资、城市预算与 PK 示例（2.8.0 合成数据）</summary>
+<summary>查看工资、城市预算与 PK 示例（2.9.0 合成数据）</summary>
 
-![到手工资，缴费参数自行核对](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/52-payroll.png)
+![到手工资，缴费参数自行核对](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/52-payroll.png)
 
-![对比表格固定首列，横向查看多项收入](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/57-table.png)
+![对比表格固定首列，横向查看多项收入](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/57-table.png)
 
-![双 Offer 比较的个人权重](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/55-pk-charts.png)
+![双 Offer 比较的个人权重](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/55-pk-charts.png)
 
-![按自己的预算看城市结余](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/54-budget.png)
+![按自己的预算看城市结余](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/54-budget.png)
 
 </details>
 

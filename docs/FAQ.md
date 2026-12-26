@@ -4,9 +4,11 @@
 
 ## 下载和更新
 
-**朋友需要账号、开发环境或 API Key 吗？** 不需要。分享[官方发布页](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0)，让每个人在自己的设备下载 EXE 或 APK。无需安装 Node、JDK 等工具。初次使用从空记录开始，基础功能不要求 AI，没有试用倒计时。
+**图标换了，还是同一个应用吗？** 2.9.0 是原 Offer King 的「求职特刊」版，使用橙色皇冠。不要卸载原版或清数据。若系统要求先卸载，或打开后看不到旧记录，请停止操作，先看[原位升级与复核](DOWNLOAD.md#upgrade)。独立预览包不属于这条升级路径。
 
-**为什么 Latest 和首页不一样？** 2.8.0 是候选试用版，不改正式版的 Latest。选择指定版本的 Assets，不要下载 Source code。macOS、iOS、Linux 暂无可安装包。
+**朋友需要账号、开发环境或 API Key 吗？** 不需要。分享[官方发布页](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0)，让每个人在自己的设备下载 EXE 或 APK。无需安装 Node、JDK 等工具。初次使用从空记录开始，基础功能不要求 AI，没有试用倒计时。
+
+**为什么 Latest 和首页不一样？** 2.9.0 是候选试用版，不改正式版的 Latest。选择指定版本的 Assets，不要下载 Source code。macOS、iOS、Linux 暂无可安装包。
 
 **为什么没有提醒？** Windows 2.5.4 起、安卓试用版 2.6.1 起已支持相应提醒。打开「帮助与关于 → 应用更新」，检查候选开关、忽略记录和网络，手动检查。安卓 2.6.0 及更早试用版请直接手动下载。提醒不会自动安装。详见[更新规则](DOWNLOAD.md#notice)。
 

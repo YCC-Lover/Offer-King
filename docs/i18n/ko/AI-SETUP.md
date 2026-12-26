@@ -1,4 +1,4 @@
-# AI 설정 가이드 · Offer King 2.8.0
+# AI 설정 가이드 · Offer King 2.9.0
 
 [简体中文](../../AI-SETUP.md) · [English](../en/AI-SETUP.md) · [日本語](../ja/AI-SETUP.md) · [한국어](AI-SETUP.md)
 
@@ -24,7 +24,7 @@
 3. 실제 직무에 적용되는 모델과 검색 서비스를 확인하세요. 기기 내 설정 점검은 무료입니다. 실제 연결 검사는 테스트용 데이터를 사용하며 요금이 들 수 있습니다. 동의한 경우에만 실행하고 모델 출력과 검색 결과를 따로 확인하세요.
 4. 직무 한 건을 직접 조사하거나 자동 조사 설정을 켜고 저장하세요. 자동 조사는 한 건을 생성한 직후 한 번만 실행되며 입력 중, 일괄 등록, 백업 가져오기 시에는 실행되지 않습니다. 출처, 급여 단위, 회사 공통 정보를 확인한 뒤 불필요한 제안을 취소하고 명시적으로 저장하세요. 조사에 실패해도 이미 만든 지원 기록은 유지됩니다.
 
-![적용 중인 모델과 검색 서비스 확인 화면(중국어)](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/38-ai.png)
+![적용 중인 모델과 검색 서비스 확인 화면(중국어)](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/38-ai.png)
 
 ## 원하는 모델 연결하기
 

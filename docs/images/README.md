@@ -2,9 +2,9 @@
 
 `00-brand.png` 是随应用使用的 Offer King 品牌图标，用于项目首页，逐字节复用现有品牌资源；它不是产品截图。下述版本和演示资料说明适用于界面截图。
 
-## 2.8.0 · 2026-12-26
+## 2.9.0 · 2026-12-26
 
-[下载 29 秒中文字幕操作演示](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-Demo.mp4) · [带时间点的操作指南](../QUICKSTART.md#video) · [返回项目首页](../../README.md)
+[下载 29 秒中文字幕操作演示](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-Demo.mp4) · [带时间点的操作指南](../QUICKSTART.md#video) · [返回项目首页](../../README.md)
 
 全部素材来自独立空白配置和虚构记录，演示不调用真实模型。界面语言可以切换，用户自己输入的公司名和笔记不会自动翻译。
 
@@ -14,14 +14,18 @@
 | 38–42 | [未配置 AI](38-ai.png)、[看板](39-board.png)、[公司库](40-companies.png)、[双 Offer](41-compare.png)、[检查更新](42-update.png)。 |
 | 43–46 | [深色模式](43-dark.png)、[English](44-en.png)、[日本語](45-ja.png)、[한국어](46-ko.png)。 |
 | 47–49 | [手机首页](47-phone-home.png)、[日程](48-phone-schedule.png)、[看板](49-phone-board.png)，412 × 915 移动浏览器触控模拟，不是安卓真机截图。 |
-| 50 | [短动图](50-workflow.gif)，2.8.0 共用界面在浏览器中实际运行的操作录屏片段。完整 MP4 有指针、点击提示和独立字幕区，无声音。 |
+| 50 | [短动图](50-workflow.gif)，2.9.0 共用界面在浏览器中实际运行的操作录屏片段。完整 MP4 有指针、点击提示和独立字幕区，无声音。 |
 | 51–57 | [薪资](51-salary.png)、[到手试算](52-payroll.png)、[城市预算](53-city.png)、[生活账本](54-budget.png)、[PK 图表](55-pk-charts.png)、[详情](56-detail.png)、[对比表格](57-table.png)。 |
 
-另附 [Windows 2.7.0 实际发现 2.8.0 的画面](58-update-from-270.png)，来自隔离配置下的联网检查，不属于新版 UI 截图，也不代表已覆盖安装。
+历史参考：[Windows 2.7.0 实际发现 2.8.0](58-update-from-270.png)，来自隔离配置下的联网检查，不属于新版 UI 截图，也不代表已覆盖安装。
 
-除 47–50、58 和视频外，本版截图均来自 Windows 打包程序，目标内容区为 1360 × 930 逻辑像素，PNG 像素尺寸随系统缩放变化。正文引用的 2.8.0 图片指向同一公开仓库的发布提交，方便对照历史版本；本目录仍提供原文件。画面是任务示例，并非实际公司的资料、评价或薪资承诺。
+除 47–50、58 和视频外，本版截图均来自 Windows 打包程序，目标内容区为 1360 × 930 逻辑像素，PNG 像素尺寸随系统缩放变化。正文引用的 2.9.0 图片指向同一公开仓库的发布提交，方便对照历史版本；本目录仍提供原文件。画面是任务示例，并非实际公司的资料、评价或薪资承诺。
 
-![深色模式下的首页与待办](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/43-dark.png)
+![深色模式下的首页与待办](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/43-dark.png)
+
+## 2.8.0 历史截图
+
+[查看绿色界面及当时的演示说明](https://github.com/YCC-Lover/Offer-King/tree/v2.8.0/docs/images)。新旧版对照也可在[官网首页](https://offer-king-careers.actualelephant1.chatgpt.site/)切换。
 
 ## 2.7.0 历史截图（22–31）
 

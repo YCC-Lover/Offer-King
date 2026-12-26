@@ -1,10 +1,12 @@
-# AI 配置与少手填指南 · 2.8.0
+# AI 配置与少手填指南 · 2.9.0
 
 [简体中文](AI-SETUP.md) · [English](i18n/en/AI-SETUP.md) · [日本語](i18n/ja/AI-SETUP.md) · [한국어](i18n/ko/AI-SETUP.md)
 
 [项目首页](../README.md) · [下载与升级](DOWNLOAD.md) · [第一次使用](QUICKSTART.md) · [隐私](PRIVACY.md) · [排错](#help)
 
 **先决定需不需要 AI。** 记录、求职日程、面试复盘、薪资比较和备份都不需要密钥。安装包没有共享 Key；「免费 AI 起步」是配置预设，不承诺免费额度、速度或可用性。模型、联网搜索和测试都可能消耗额度或收费。
+
+**从旧版升级？** 先按[原位更新步骤](DOWNLOAD.md#upgrade)安装，再检查「设置与备份 → AI 调研」里的服务、模型、密钥状态和自动调研开关。无需为了升级移除密钥或重新测试连接。看不到原配置时，先确认设备和系统账户，别清数据。JSON 备份不能恢复密钥。
 
 ## 先分清：本机规则、AI 原文，还是联网查询？
 
@@ -27,7 +29,7 @@
 
 打开 **设置与备份 → AI 调研**，手机从「更多」进入。先看顶部当前岗位采用的「分析模型」「联网来源」和自动调研开关，再往下找到「免费 AI 起步」。已有可用模型的用户可以跳到[验证配置](#test)。
 
-![2.8.0 未配置示例：查看生效模型、联网来源、自动调研开关和检查入口](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/38-ai.png)
+![2.9.0 未配置示例：查看生效模型、联网来源、自动调研开关和检查入口](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/38-ai.png)
 
 1. 用自己的账号到 [OpenRouter 密钥页](https://openrouter.ai/settings/keys) 创建模型 Key，在 App 的「OpenRouter 免费模型 API Key」粘贴。
 2. 到 [Tavily 控制台](https://app.tavily.com/home) 获取自己的搜索 Key，粘贴到「免费起步 Tavily API Key」。不要把两把密钥填反。先确认服务商套餐、额度和按量付费设置。
@@ -79,7 +81,7 @@ Windows 需自行运行本机服务并准备模型，默认回环地址 `http://
 原路线可在「原有官方提供商 · 百炼／DeepSeek」管理。不想更换时无需重新填密钥。
 
 - 公司综合调研优先百炼；不可用时可转 DeepSeek 非联网分析，不能当作实时资料。
-- 在 **2.8.0 内置官方路线**，岗位联网补全与公司风险调研仅用 DeepSeek。应用只允许 `deepseek-v4-pro` 执行这两项官方联网任务，不会把 Flash 静默升级为 Pro。仅有百炼不能完成岗位任务。这里描述应用内规则，不是对服务商实时能力的保证。
+- 在 **2.9.0 内置官方路线**，岗位联网补全与公司风险调研仅用 DeepSeek。应用只允许 `deepseek-v4-pro` 执行这两项官方联网任务，不会把 Flash 静默升级为 Pro。仅有百炼不能完成岗位任务。这里描述应用内规则，不是对服务商实时能力的保证。
 - 原文提取可用已配置的 DeepSeek Flash 或 Pro。也可以在「按任务分别指定模型（高级）」为公司、岗位、风险分别选择已保存的兼容配置，确认生效范围后保存。
 
 <a id="help"></a>
