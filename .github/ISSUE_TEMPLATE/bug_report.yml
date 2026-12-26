@@ -27,7 +27,7 @@ body:
     attributes:
       label: App 版本 / App version
       description: "在“帮助与关于”中查看；无法打开时填下载的包版本，不清楚可写“未知”。Check Help & About or the downloaded file; unknown is acceptable."
-      placeholder: "例如 2.7.0 候选试用版 / e.g. 2.7.0 trial"
+      placeholder: "例如 2.8.0 候选试用版 / e.g. 2.8.0 trial"
     validations:
       required: true
   - type: dropdown

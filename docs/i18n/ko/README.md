@@ -2,7 +2,7 @@
 
 [简体中文](../../../README.md) · [English](../en/README.md) · [日本語](../ja/README.md) · [한국어](README.md)
 
-**[Windows x64 다운로드](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-Setup-2.7.0.exe) · [Android 체험용 APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-2.7.0-android-trial.apk) · [2.7.0 사전 배포판](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.7.0)**
+**[Windows x64 다운로드](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-Setup-2.8.0.exe) · [Android 체험용 APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-android-trial.apk) · [2.8.0 사전 배포판](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0)**
 
 [설치·업데이트·파일 확인](DOWNLOAD.md) · [AI 설정(선택)](AI-SETUP.md) · [의견 보내기](../../../CONTRIBUTING.md)
 
@@ -10,7 +10,11 @@
 
 > Windows 설치 파일은 서명되지 않았고 APK는 개발용 인증서로 서명했습니다. Windows 실제 설치·업데이트·제거와 Android 실기기 설치·업데이트 및 AI 설정 유지는 검증하지 않았습니다. **먼저 백업을 내보내고 기존 앱이나 데이터를 지우지 마세요.**
 
-![다가오는 면접과 7일 일정을 보여 주는 홈 화면. 중국어 화면과 가상 데이터 사용](../../images/23-today.png)
+**[29초 사용 영상 다운로드 · MP4](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-Demo.mp4)** (무음, 중국어 자막) · [업데이트 알림](DOWNLOAD.md#updates)
+
+**2.8의 변경 사항:** 홈에서 날짜를 누르면 그날 일정이 열립니다. PC에서는 사이드바를 접어 보드를 넓게 보고, 작은 화면에서는 필요할 때만 필터를 펼칠 수 있습니다. 두 제안 비교 화면과 전체 표를 오갈 수 있습니다. 직접 입력한 기록은 원래 언어로 유지됩니다.
+
+![한국어 홈 화면과 중국어로 작성한 가상 지원 기록](../../images/46-ko.png)
 
 ## 세 단계로 시작하세요
 
@@ -27,8 +31,8 @@
 
 오퍼와 회사 평가도 비교할 수 있습니다. 실수령액 계산은 중국 본토 기준이며 한국의 급여 계산용이 아닙니다. 표시 언어를 바꿔도 입력한 기록은 바뀌지 않습니다.
 
-<img src="../../images/30-phone-schedule.png" width="255" alt="모바일 일정 화면(중국어)">
+<img src="../../images/48-phone-schedule.png" width="255" alt="모바일 일정 화면(중국어)">
 
-[화면별 안내(중국어)](../../QUICKSTART.md) · [검증 범위](../../RELEASE-2.7.0.md#checks) · [개인정보 안내(중국어)](../../PRIVACY.md) · [오류 제보](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
+[화면별 안내(중국어)](../../QUICKSTART.md) · [검증 범위](../../RELEASE-2.8.0.md#checks) · [개인정보 안내(중국어)](../../PRIVACY.md) · [오류 제보](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
 
 이 저장소는 가이드와 체험판 배포용입니다. Source code는 설치 파일이 아닙니다. 다른 사람에게는 백업이나 키 대신 배포 링크를 보내세요.

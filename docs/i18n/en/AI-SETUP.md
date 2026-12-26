@@ -1,10 +1,12 @@
-# AI setup · Offer King 2.7.0
+# AI setup · Offer King 2.8.0
 
 [简体中文](../../AI-SETUP.md) · [English](AI-SETUP.md) · [日本語](../ja/AI-SETUP.md) · [한국어](../ko/AI-SETUP.md)
 
 [Get started](README.md) · [Downloads](DOWNLOAD.md) · [Detailed Chinese guide](../../AI-SETUP.md)
 
 **Start without a key.** The schedule, interview notes, rankings, comparisons and backups work without AI. There is no shared key. Providers can charge for model calls, searches and tests; the preset name does not guarantee a free quota.
+
+No shared API key is included. If you are upgrading, check your existing provider status before entering anything again.
 
 ## Which tool fits?
 
@@ -22,7 +24,7 @@
 3. Check the active job route. The local configuration check costs nothing. A live check uses test content and may cost credits; consent only if you want to make those requests. Check model output and search separately.
 4. Research one job manually, or opt in and save the automatic preference. It runs once after a single job is created, never while typing, importing a backup or pasting a table. Verify the company and sources, pay units and shared fields. Review or undo prefilled values and explicitly save. A failed request does not delete the job.
 
-![Where to check the active model and search source, in Chinese](../../images/28-ai.png)
+![Where to check the active model and search source, in Chinese](../../images/38-ai.png)
 
 ## Bring a model
 

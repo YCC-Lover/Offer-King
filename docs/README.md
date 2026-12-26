@@ -2,9 +2,11 @@
 
 [首页](../README.md) · [English](i18n/en/README.md) · [日本語](i18n/ja/README.md) · [한국어](i18n/ko/README.md)
 
-**当前候选试用版 2.7.0**　[Windows x64](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-Setup-2.7.0.exe) · [Android APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-2.7.0-android-trial.apk) · [下载与安全说明](DOWNLOAD.md)
+**当前候选试用版 2.8.0**　[Windows x64](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-Setup-2.8.0.exe) · [Android APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-android-trial.apk) · [下载与安全说明](DOWNLOAD.md)
 
 Windows 未正式签名、安卓使用开发测试签名。真实安装与安卓真机尚未验收。升级前请先导出 JSON，保留附件原件和原安装。
+
+[29 秒操作实录 · 下载 MP4](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-Demo.mp4) · [分步图解](QUICKSTART.md#video) · [检查更新](DOWNLOAD.md#notice) · [查看新版截图](images/README.md)
 
 ## 我现在想做什么？
 
@@ -19,4 +21,4 @@ Windows 未正式签名、安卓使用开发测试签名。真实安装与安卓
 | 换设备、导出或恢复 | [操作步骤](QUICKSTART.md#backup) · [哪些内容不进备份](PRIVACY.md#backup) |
 | 遇到问题，想反馈 | [常见问题](FAQ.md) · [试用反馈](../CONTRIBUTING.md) · [私密安全报告](../SECURITY.md) |
 
-[本版说明](RELEASE-2.7.0.md) · [历史更新记录](../CHANGELOG.md) · [所有发布](https://github.com/YCC-Lover/Offer-King/releases) · [整理中的改进方向](../ROADMAP.md) · [许可](../LICENSE.md)
+[本版说明](RELEASE-2.8.0.md) · [历史更新记录](../CHANGELOG.md) · [所有发布](https://github.com/YCC-Lover/Offer-King/releases) · [整理中的改进方向](../ROADMAP.md) · [许可](../LICENSE.md)

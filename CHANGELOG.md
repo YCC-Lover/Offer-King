@@ -4,6 +4,16 @@
 
 这里记录面向使用者的变化与已知限制。每个版本的安装包和校验信息以对应发布页为准。
 
+## 2.8.0 候选试用版（Pre-release）· 2026-12-26
+
+[Windows / Android](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0) · [操作演示](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-Demo.mp4) · [升级前必读](docs/DOWNLOAD.md#upgrade) · [已测与未测](docs/RELEASE-2.8.0.md#checks)
+
+- **今天先做什么**：首次使用突出录入和备份。已有记录时优先显示下一项与七日安排；点击日期直达那天的日程，首页可分别查看逾期、今天和未来七天的任务。
+- **小屏也能专注**：桌面导航可以收起，短窗口把高级筛选折叠起来。求职看板和手机底栏调整布局，详情和比较页面保留常用操作。
+- **看得清、找得到**：更新卡片、表格、焦点和切换反馈，支持系统减少动态效果。小屏、大字号、深色及四语界面一起适配。
+- **更新提醒**：查看新版时直接定位应用更新面板，明确区分仅正式版、手动检查与忽略状态。沿用现有前台查询和用户偏好，不自动下载安装。
+- **升级边界**：保留安装身份和本机数据方式；Windows 未正式签名、安卓使用此前的开发测试签名。先备份，不卸载。真实安装和安卓真机未验收。
+
 ## 2.7.0 候选试用版（Pre-release）· 2026-12-13
 
 [下载 Windows 与安卓](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.7.0) · [升级保留记录](docs/DOWNLOAD.md#upgrade) · [已测与未测](docs/RELEASE-2.7.0.md#checks)

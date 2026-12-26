@@ -2,7 +2,7 @@
 
 [简体中文](../../../README.md) · [English](README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md)
 
-**[Windows x64](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-Setup-2.7.0.exe) · [Android trial APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.7.0/Offer-King-2.7.0-android-trial.apk) · [2.7.0 pre-release](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.7.0)**
+**[Windows x64](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-Setup-2.8.0.exe) · [Android trial APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-android-trial.apk) · [2.8.0 pre-release](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0)**
 
 [Install, upgrade & verify](DOWNLOAD.md) · [Optional AI setup](AI-SETUP.md) · [Send feedback](../../../CONTRIBUTING.md)
 
@@ -10,7 +10,11 @@ Keep track of applications, interview notes and offer deadlines on your own devi
 
 > Windows is unsigned. The APK uses a development certificate. Real Windows installs, upgrades and uninstall, as well as Android device installs, upgrades and AI key retention, are unverified. **Export a backup before upgrading. Do not uninstall or clear storage first.**
 
-![A sample day with the next interview and a seven-day outlook, shown in Chinese](../../images/23-today.png)
+**[Watch the 29-second walkthrough · MP4 download](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-Demo.mp4)** (silent, Chinese captions) · [Update notices](DOWNLOAD.md#updates)
+
+**New in 2.8:** Pick a day on Home to open its schedule. Collapse the desktop sidebar to see more of the board. On smaller screens, expand filters only when needed. Switch between a two-offer comparison and a wider table without losing sight of the role. The sample records below stay in their original language.
+
+![English interface with fictional job entries in Chinese](../../images/44-en.png)
 
 ## Try it in three steps
 
@@ -27,8 +31,8 @@ Lakehouse Labs | Analyst | Dublin | Confirm time
 
 Compare offers, rank companies or review risk before deciding. Payroll estimates use mainland China assumptions, regardless of display language. Switching languages does not translate your own records.
 
-<img src="../../images/30-phone-schedule.png" width="255" alt="Phone schedule in Chinese with fictional records">
+<img src="../../images/48-phone-schedule.png" width="255" alt="Phone schedule in Chinese with fictional records">
 
-[Full illustrated guide (Chinese)](../../QUICKSTART.md) · [Test limits](../../RELEASE-2.7.0.md#checks) · [Privacy (Chinese)](../../PRIVACY.md) · [Report a bug](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
+[Full illustrated guide (Chinese)](../../QUICKSTART.md) · [Test limits](../../RELEASE-2.8.0.md#checks) · [Privacy (Chinese)](../../PRIVACY.md) · [Report a bug](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
 
 This repository distributes guides and candidate builds. The **Source code** archives are not installers. Share the release link, not your backup or keys.
