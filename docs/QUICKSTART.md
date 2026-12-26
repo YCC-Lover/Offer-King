@@ -22,7 +22,7 @@
 
 从[官方 2.8.0 发布页](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0)选对应平台的 EXE 或 APK。[文件名、校验方法与安装边界](DOWNLOAD.md#verify)。这是候选试用版，Windows 未正式签名、安卓为测试签名，真实安装尚未验收。已用旧版？先看[保留记录升级](DOWNLOAD.md#upgrade)，不卸载、不清除数据。
 
-![首次打开：从首页新增投递、批量录入或导入备份](images/32-welcome.png)
+![首次打开：从首页新增投递、批量录入或导入备份](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/32-welcome.png)
 
 ## 一、把投递放进来
 
@@ -52,7 +52,7 @@
 
 每次最多 100 条、50,000 字符。支持制表符、竖线和中英文逗号；每行一个岗位，不支持公式或多行单元格。重复判断使用公司、岗位、城市；归档记录也可能导致重复。提示同名歧义时请改为单条创建，手动核对公司。
 
-![批量预览示例：重复行不可选，其他行分别显示新建或复用](images/35-paste-review.png)
+![批量预览示例：重复行不可选，其他行分别显示新建或复用](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/35-paste-review.png)
 
 <a id="schedule"></a>
 
@@ -60,7 +60,7 @@
 
 先看首页「接下来」，点击「七日安排」里的具体日期直达当天。如果想看**从今天起的七天**，点「七日安排」标题。直接从导航进入「求职日程」则按周一到周日查看。点某一天只看当天，再点一次取消。支持按公司、岗位、城市或事项搜索。
 
-![按周查看复试、笔试与 Offer 截止](images/34-schedule.png)
+![按周查看复试、笔试与 Offer 截止](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/34-schedule.png)
 
 - 绿色圆点是待办，金色方点是 Offer 决策截止。两个约定落在同一分钟会提示；它不判断整场面试的持续时长。
 - 「快速跟进」里，空白事项可点常用短语，再选明天、下周同日或自定义时间，最后点「保存跟进」。点击完成会记录这次跟进并清除该条待办，不会自动推进阶段。
@@ -75,8 +75,8 @@
 在进行中的岗位卡或日程待办点「准备与复盘」。准备页可看岗位要求、技能、公司简介、人工风险备注和最近五条笔试、面试或笔记。检查清单只在本次窗口有效，长期保存请写入复盘。
 
 <p align="center">
-  <img src="images/36-prepare.png" width="47%" alt="面试前检查和最近的交流">
-  <img src="images/37-review.png" width="47%" alt="复盘问题、结果与安排下一步">
+  <img src="https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/36-prepare.png" width="47%" alt="面试前检查和最近的交流">
+  <img src="https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/37-review.png" width="47%" alt="复盘问题、结果与安排下一步">
 </p>
 
 点「开始记录」，选择面试、笔试或准备笔记，写下问题、改进或结果。默认保留原待办，也可以完成或替换。确认「保存复盘」后去岗位的「流程记录」回看。**该操作不调用 AI，也不替你改阶段。** 未确认的表格和复盘输入仅留在当前窗口，不能靠断电恢复。

@@ -14,7 +14,7 @@ Keep track of applications, interview notes and offer deadlines on your own devi
 
 **New in 2.8:** Pick a day on Home to open its schedule. Collapse the desktop sidebar to see more of the board. On smaller screens, expand filters only when needed. Switch between a two-offer comparison and a wider table without losing sight of the role. The sample records below stay in their original language.
 
-![English interface with fictional job entries in Chinese](../../images/44-en.png)
+![English interface with fictional job entries in Chinese](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/44-en.png)
 
 ## Try it in three steps
 
@@ -31,7 +31,7 @@ Lakehouse Labs | Analyst | Dublin | Confirm time
 
 Compare offers, rank companies or review risk before deciding. Payroll estimates use mainland China assumptions, regardless of display language. Switching languages does not translate your own records.
 
-<img src="../../images/48-phone-schedule.png" width="255" alt="Phone schedule in Chinese with fictional records">
+<img src="https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/48-phone-schedule.png" width="255" alt="Phone schedule in Chinese with fictional records">
 
 [Full illustrated guide (Chinese)](../../QUICKSTART.md) · [Test limits](../../RELEASE-2.8.0.md#checks) · [Privacy (Chinese)](../../PRIVACY.md) · [Report a bug](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
 

@@ -27,7 +27,7 @@
 
 打开 **设置与备份 → AI 调研**，手机从「更多」进入。先看顶部当前岗位采用的「分析模型」「联网来源」和自动调研开关，再往下找到「免费 AI 起步」。已有可用模型的用户可以跳到[验证配置](#test)。
 
-![2.8.0 未配置示例：查看生效模型、联网来源、自动调研开关和检查入口](images/38-ai.png)
+![2.8.0 未配置示例：查看生效模型、联网来源、自动调研开关和检查入口](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/38-ai.png)
 
 1. 用自己的账号到 [OpenRouter 密钥页](https://openrouter.ai/settings/keys) 创建模型 Key，在 App 的「OpenRouter 免费模型 API Key」粘贴。
 2. 到 [Tavily 控制台](https://app.tavily.com/home) 获取自己的搜索 Key，粘贴到「免费起步 Tavily API Key」。不要把两把密钥填反。先确认服务商套餐、额度和按量付费设置。

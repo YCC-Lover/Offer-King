@@ -6,10 +6,13 @@
 
 **2026-12-26 · 候选试用版（Pre-release）**。无需登录 GitHub 或注册应用账号，不需要 Node、JDK 或 AI 密钥。一个设备选一个包。
 
-| 设备 | 点这里直接下载 | 安装前须知 |
-| --- | --- | --- |
-| Windows 10 / 11 x64 | [下载 EXE · 107 MiB](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-Setup-2.8.0.exe) | NSIS 安装包，未正式签名 |
-| Android · 最低 SDK 24，目标 36 | [下载 APK · 32 MiB](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-android-trial.apk) | 通用 APK，沿用 2.7.0 开发测试签名 |
+### [Windows x64 · 下载 EXE](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-Setup-2.8.0.exe)
+
+Windows 10 / 11 x64 · 约 107 MiB · NSIS 安装包，未正式签名。
+
+### [安卓 · 下载 APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-android-trial.apk)
+
+最低 SDK 24，目标 36 · 约 32 MiB · 通用 APK，沿用 2.7.0 开发测试签名。
 
 [官方发布页与全部文件](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0) · [演示 MP4](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-Demo.mp4) · [离线指南](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/START-HERE.md) · [SHA-256 清单](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/SHA256SUMS.txt) · [验证报告](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/TEST-RESULTS.md) · [报告 JSON](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/TEST-RESULTS.json)
 
@@ -58,7 +61,16 @@
 2. 勾选 **同时接收候选试用版提醒**，点击 **检查更新**。如果以前忽略过这个版本，先恢复提醒。关闭自动检查时也可手动检查。
 3. 提示发现新版后，点「查看新版」→「打开官方发布页」，选择对应平台的安装包。旧版可能需要在帮助页向下滚动；2.8.0 的「查看新版」会直接定位到更新面板。
 
-![2.8.0 更新面板：当前版本、手动检查、自动检查与候选提醒两个独立开关](images/42-update.png)
+![2.8.0 更新面板：当前版本、手动检查、自动检查与候选提醒两个独立开关](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/42-update.png)
+
+<details>
+<summary><strong>旧版用户看这里：Windows 2.7.0 实际收到的 2.8.0 提醒</strong></summary>
+
+![旧版 2.7.0 联网检查发现 2.8.0，同一页列出更新文件和打开官方发布页按钮](images/58-update-from-270.png)
+
+这是在隔离的 Windows 2.7.0 解包程序中手动检查的结果。核对了官方发布页的跳转目标，没有运行安装器。安卓旧版通过实际公开列表匹配测试，不代表已在手机上安装或收到提醒。
+
+</details>
 
 这是**前台查询，不是即时系统推送**。启用自动检查后，使用应用时最多每 24 小时自动检查一次。只访问官方仓库的公开版本信息，不发送求职记录、不调用 AI、不自动下载或安装。已经是 2.8.0、只看正式版、忽略该版本或 GitHub 网络不可用时可能没有提示。网络恢复后可以再试，或打开[指定发布页](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0)。
 

@@ -14,7 +14,7 @@
 
 **2.8의 변경 사항:** 홈에서 날짜를 누르면 그날 일정이 열립니다. PC에서는 사이드바를 접어 보드를 넓게 보고, 작은 화면에서는 필요할 때만 필터를 펼칠 수 있습니다. 두 제안 비교 화면과 전체 표를 오갈 수 있습니다. 직접 입력한 기록은 원래 언어로 유지됩니다.
 
-![한국어 홈 화면과 중국어로 작성한 가상 지원 기록](../../images/46-ko.png)
+![한국어 홈 화면과 중국어로 작성한 가상 지원 기록](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/46-ko.png)
 
 ## 세 단계로 시작하세요
 
@@ -31,7 +31,7 @@
 
 오퍼와 회사 평가도 비교할 수 있습니다. 실수령액 계산은 중국 본토 기준이며 한국의 급여 계산용이 아닙니다. 표시 언어를 바꿔도 입력한 기록은 바뀌지 않습니다.
 
-<img src="../../images/48-phone-schedule.png" width="255" alt="모바일 일정 화면(중국어)">
+<img src="https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/48-phone-schedule.png" width="255" alt="모바일 일정 화면(중국어)">
 
 [화면별 안내(중국어)](../../QUICKSTART.md) · [검증 범위](../../RELEASE-2.8.0.md#checks) · [개인정보 안내(중국어)](../../PRIVACY.md) · [오류 제보](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
 

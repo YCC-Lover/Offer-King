@@ -25,7 +25,7 @@ No account or developer tools needed. Use the linked files, not GitHub's Source 
 
 Windows 2.5.4+ and Android trials from 2.6.1: open **Help & about → App updates**, turn on **Include preview release notifications**, then choose **Check for updates**. Restore ignored notices if necessary. No menu? Use the direct download above. Automatic checks run while the app is in use, at most once per 24 hours. Notices open the official release page; they never download or install an update automatically. The Latest badge may still point to an older stable release.
 
-[See the update panel (Chinese)](../../images/42-update.png)
+[See the update panel (Chinese)](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/42-update.png)
 
 ## Verify the download
 

@@ -8,7 +8,7 @@
 
 有记录时，下一项和接下来七天的日期在最上方。点具体日期只看那一天，点「七日安排」标题看从今天开始的七天。待办列表可以单独看逾期、今天或未来七天。第一次打开则从创建、批量录入或导入备份开始。
 
-![新版首页：下一件事、七日安排、待办筛选和投递总览](images/33-today.png)
+![新版首页：下一件事、七日安排、待办筛选和投递总览](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/33-today.png)
 
 ## 从跟进到比较
 
@@ -17,7 +17,7 @@
 - **对比**：在双 Offer PK 和表格之间切换。表头和首列保持可见，调整个人偏好后明确保存。城市生活、薪资分析和到手工资的数字各有用途，[示例演练](COMPARE.md)会带你逐项核对。
 - **可读性**：浅色、深色、跟随系统，90%–125% 字号和中英日韩界面。切换语言不改个人记录。交互反馈遵循系统减少动态效果设置。
 
-![看板上的笔试、初面和复试列](images/39-board.png)
+![看板上的笔试、初面和复试列](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/39-board.png)
 
 [图解与分段时间点](QUICKSTART.md#video) · [深色和手机预览](images/README.md) · [AI 配置与费用](AI-SETUP.md)
 

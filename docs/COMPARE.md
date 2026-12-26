@@ -20,7 +20,7 @@
 
 ## 2. 先把薪酬的口径填对
 
-![薪资分析：查看同币种年包、首年总包及组成](images/51-salary.png)
+![薪资分析：查看同币种年包、首年总包及组成](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/51-salary.png)
 
 进入岗位详情的“薪酬福利”，按 Offer 原文填写月薪、一年薪数、奖金、股票、补贴等信息。点击“保存薪酬福利”或“保存全部更改”，再到“薪资分析”查看结果；也可以从分析页点击“编辑这份薪酬”返回修改。
 
@@ -44,13 +44,13 @@
 3. 对比月度明细和全年估算。工具按页面列出的工资和扣除假设计算，不能替代实际工资单。尤其要检查额外薪数、奖金是否发放、入职月份等条件；不要把税前年包除以 12 直接当成每月到手。
 4. 试算结果不会自动改动岗位或城市预算。确认后再将**年度税后现金收入**填进下一步。
 
-![到手工资：选择已有岗位，核对城市、输入与估算，不改动原岗位](images/52-payroll.png)
+![到手工资：选择已有岗位，核对城市、输入与估算，不改动原岗位](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/52-payroll.png)
 
 <a id="city"></a>
 
 ## 4. 为城市生活留一份预算
 
-![城市预算：填写税后现金、五项月支出，并明确保存](images/53-city.png)
+![城市预算：填写税后现金、五项月支出，并明确保存](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/53-city.png)
 
 1. 打开“城市生活”，点击“新建预算”。
 2. 选择“关联岗位（可选）”，填写预算城市与币种。如果之后想在 PK 中使用这份预算，请关联对应岗位。
@@ -60,7 +60,7 @@
 
 举个纯演示的例子：税后现金 180,000 / 年，五项月支出合计 6,000，那么按这些输入计算的年度储蓄为 108,000。这只是输入条件下的算术结果，不是收入或物价承诺。
 
-![生活账本：按上述演示预算拆解支出与预计现金储蓄](images/54-budget.png)
+![生活账本：按上述演示预算拆解支出与预计现金储蓄](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/54-budget.png)
 
 可以为同一城市保存不同生活方式，或为同一岗位保留多份预算。币种变更只改金额单位，原数字不会自动换算，请重新核对所有金额。
 
@@ -68,7 +68,7 @@
 
 ## 5. 做一次属于自己的双 Offer PK
 
-![双 Offer PK：选择两份岗位，填写个人评分并保存方案](images/41-compare.png)
+![双 Offer PK：选择两份岗位，填写个人评分并保存方案](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/41-compare.png)
 
 1. 打开“Offer 对比 → 双 Offer PK”。至少有两份不同岗位，才能保存双 Offer 方案；尚在面试的岗位也能参与，但不代表已经收到 Offer。
 2. 在“Offer A”和“Offer B”中选出要比较的两份岗位，给方案起一个便于认出的名字。
@@ -78,7 +78,7 @@
 
 缺少必要信息时，图表可能显示“待补充”或不显示综合分，这是在提醒你补足信息。自动相对分只在数据完整、币种一致时计算，也不代表市场薪酬排名。
 
-![个人权重下的维度差异与综合分：只反映当前方案，不是企业客观排名](images/55-pk-charts.png)
+![个人权重下的维度差异与综合分：只反映当前方案，不是企业客观排名](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/55-pk-charts.png)
 
 保存的方案会读取岗位与预算的最新正式资料重新计算，不是锁定当时金额的历史快照。
 

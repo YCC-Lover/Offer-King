@@ -14,7 +14,7 @@
 
 **2.8 の変更点：** ホームで日付を選ぶと、その日の予定が開きます。PC ではサイドバーを折りたたみ、小さな画面では必要なときだけ絞り込みを展開できます。2 件のオファーの比較と一覧表も切り替えられます。入力した記録は元の言語のままです。
 
-![日本語のホーム画面。応募データは架空の中国語の例](../../images/45-ja.png)
+![日本語のホーム画面。応募データは架空の中国語の例](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/45-ja.png)
 
 ## まずはこの3つを試す
 
@@ -31,7 +31,7 @@
 
 オファー比較や会社別の評価も利用できます。手取り試算は中国本土の制度が前提で、日本の給与計算には対応していません。表示言語を変えても入力した内容は変わりません。
 
-<img src="../../images/48-phone-schedule.png" width="255" alt="スマートフォンの予定画面（中国語）">
+<img src="https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/48-phone-schedule.png" width="255" alt="スマートフォンの予定画面（中国語）">
 
 [図解ガイド（中国語）](../../QUICKSTART.md) · [検証範囲](../../RELEASE-2.8.0.md#checks) · [プライバシー（中国語）](../../PRIVACY.md) · [不具合の報告](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
 

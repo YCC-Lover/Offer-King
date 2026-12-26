@@ -8,9 +8,11 @@
 
 [简体中文](README.md) · [English](docs/i18n/en/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md)
 
-**[下载 Windows x64 · EXE](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-Setup-2.8.0.exe)**　｜　**[下载安卓 · APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-android-trial.apk)**
+**[Windows x64 ↓](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-Setup-2.8.0.exe)　·　[安卓 APK ↓](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-android-trial.apk)**
 
-[2.8.0 候选试用版](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0)　·　[29 秒操作演示 ↓ MP4](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-Demo.mp4)　·　[老用户保留数据升级](docs/DOWNLOAD.md#upgrade)
+[2.8.0 候选试用版](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.8.0) · [29 秒演示 MP4](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-Demo.mp4)
+
+[下载与校验](docs/DOWNLOAD.md#verify) · [保留数据升级](docs/DOWNLOAD.md#upgrade) · [更新提醒](docs/DOWNLOAD.md#notice)
 
 </div>
 
@@ -19,14 +21,14 @@
 **不用注册，AI 可选。** 岗位、日程和对比可以离线使用。每台设备独立保存，电脑和手机不会自动同步。
 
 > [!IMPORTANT]
-> **这是候选试用版，不是 Latest 稳定版。** Windows 未正式签名，安卓为开发测试签名。真实首装、覆盖安装和安卓真机尚未验收。升级前先导出 JSON，保留附件原件和自己的密钥，不要先卸载。[下载与校验](docs/DOWNLOAD.md) · [已测与未测](docs/RELEASE-2.8.0.md#checks)
+> **这是候选试用版，不是 Latest 稳定版。** Windows 未正式签名，安卓为开发测试签名。真实首装、覆盖安装和安卓真机尚未验收。升级前先导出 JSON，保留附件原件和自己的密钥，不要先卸载。[已测与未测](docs/RELEASE-2.8.0.md#checks)
 
-[![2.8.0 首页：下一场复试、七日安排、待办分组和投递总览。点击看图文教程。](docs/images/33-today.png)](docs/QUICKSTART.md)
+[![2.8.0 首页：下一场复试、七日安排、待办分组和投递总览。点击看图文教程。](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/33-today.png)](docs/QUICKSTART.md)
 
 <details>
 <summary><strong>展开 10 秒动图｜从今天的待办，跳到指定日期和看板</strong></summary>
 
-![操作演示：筛选今天或未来七天，点击日历日期进入日程，再打开求职看板](docs/images/50-workflow.gif)
+![操作演示：筛选今天或未来七天，点击日历日期进入日程，再打开求职看板](https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/50-workflow.gif)
 
 [下载完整演示 · 29 秒 / 约 2.7 MiB / 中文字幕、无声](https://github.com/YCC-Lover/Offer-King/releases/download/v2.8.0/Offer-King-2.8.0-Demo.mp4) · [看带时间点的图解](docs/QUICKSTART.md#video)
 
@@ -60,9 +62,9 @@
 ## 手机上的同一套操作
 
 <p align="center">
-  <img src="docs/images/47-phone-home.png" width="30%" alt="手机首页：准备与复盘、七日安排">
-  <img src="docs/images/48-phone-schedule.png" width="30%" alt="手机求职日程：按日期看面试和截止">
-  <img src="docs/images/49-phone-board.png" width="30%" alt="手机看板：切换阶段、快速跟进">
+  <img src="https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/47-phone-home.png" width="30%" alt="手机首页：准备与复盘、七日安排">
+  <img src="https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/48-phone-schedule.png" width="30%" alt="手机求职日程：按日期看面试和截止">
+  <img src="https://raw.githubusercontent.com/YCC-Lover/Offer-King/41d797dc83e0f7ae1b099100ac2130682dea920b/docs/images/49-phone-board.png" width="30%" alt="手机看板：切换阶段、快速跟进">
 </p>
 
 手机底部直达日程、看板和 Offer，其他页面从「更多」进入。图为 **2.8.0 移动界面的触控模拟**，不是安卓真机截图。截图和视频里的公司、岗位与金额均为虚构示例。
