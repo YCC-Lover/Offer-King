@@ -2,6 +2,8 @@
 
 `00-brand.png` 是随应用使用的 Offer King 品牌图标，用于项目首页，逐字节复用现有品牌资源；它不是产品截图。下述版本和演示资料说明适用于界面截图。
 
+[官网二维码原图](60-offer-king-qr.png)（990 × 990）直接指向 [Offer King 官网](https://offerking.actualelephant1.chatgpt.site/)，扫码后可选择 Windows 或安卓试用版，不会自动下载安装包。
+
 ## 2.9.0 · 2026-12-26
 
 [下载 29 秒中文字幕操作演示](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-Demo.mp4) · [带时间点的操作指南](../QUICKSTART.md#video) · [返回项目首页](../../README.md)
@@ -27,7 +29,7 @@
 
 ## 2.8.0 历史截图
 
-[查看绿色界面及当时的演示说明](https://github.com/YCC-Lover/Offer-King/tree/v2.8.0/docs/images)。新旧版对照也可在[官网首页](https://offer-king-careers.actualelephant1.chatgpt.site/)切换。
+[查看绿色界面及当时的演示说明](https://github.com/YCC-Lover/Offer-King/tree/v2.8.0/docs/images)。新旧版对照也可在[官网首页](https://offerking.actualelephant1.chatgpt.site/)切换。
 
 ## 2.7.0 历史截图（22–31）
 

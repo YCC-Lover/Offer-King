@@ -6,7 +6,7 @@
 
 ## 2.9.0 候选试用版（Pre-release）· 2026-12-26
 
-[官网与交互导览](https://offer-king-careers.actualelephant1.chatgpt.site/) · [下载 Windows / Android](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0) · [升级前必读](docs/DOWNLOAD.md#upgrade) · [验证边界](docs/RELEASE-2.9.0.md#checks)
+[官网与交互导览](https://offerking.actualelephant1.chatgpt.site/) · [下载 Windows / Android](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0) · [升级前必读](docs/DOWNLOAD.md#upgrade) · [验证边界](docs/RELEASE-2.9.0.md#checks)
 
 - **求职特刊。** 纸白底、墨黑标题和朱橙标记。首页突出下一件事与时间，桌面侧栏和手机底栏使用同一套配色。浅色和深色主题都换上了新版皇冠图标与插画。
 - **先看，再下载。** 官网加入两版界面对照、29 秒字幕实录、可复制的示例投递表，以及两个平台的安装包与校验值。GitHub 的四语下载说明同步更新。

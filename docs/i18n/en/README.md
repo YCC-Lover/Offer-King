@@ -6,13 +6,18 @@
 
 [Install, upgrade & verify](DOWNLOAD.md) · [Optional AI setup](AI-SETUP.md) · [Send feedback](../../../CONTRIBUTING.md)
 
+<p align="center">
+  <a href="https://offerking.actualelephant1.chatgpt.site/#download"><img src="../../images/60-offer-king-qr.png" width="180" height="180" alt="QR code for the Offer King website"></a><br>
+  Scan to visit the website · <a href="https://offerking.actualelephant1.chatgpt.site/#download">Tap for downloads</a>
+</p>
+
 Keep track of applications, interview notes and offer deadlines on your own device. No Offer King account, API key or cloud sync. Choose your language in **Settings & backup**. On a phone, start in the More menu.
 
 > Windows is unsigned. The APK uses a development certificate. Real Windows installs, upgrades and uninstall, as well as Android device installs, upgrades and AI key retention, are unverified. **Export a backup before upgrading. Do not uninstall or clear storage first.**
 
 **[Watch the 29-second walkthrough · MP4 download](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-Demo.mp4)** (silent, Chinese captions) · [Update notices](DOWNLOAD.md#updates)
 
-**[Career Press · 2.9](https://offer-king-careers.actualelephant1.chatgpt.site/)** brings a paper-white canvas, ink-black headings and orange highlights to desktop and mobile. Your next appointment takes the lead. Keep the existing app installed when updating. Pick a day on Home to open its schedule. Collapse the desktop sidebar to see more of the board. On smaller screens, expand filters only when needed. Switch between a two-offer comparison and a wider table without losing sight of the role. The sample records below stay in their original language.
+**[Career Press · 2.9](https://offerking.actualelephant1.chatgpt.site/)** brings a paper-white canvas, ink-black headings and orange highlights to desktop and mobile. Your next appointment takes the lead. Keep the existing app installed when updating. Pick a day on Home to open its schedule. Collapse the desktop sidebar to see more of the board. On smaller screens, expand filters only when needed. Switch between a two-offer comparison and a wider table without losing sight of the role. The sample records below stay in their original language.
 
 ![English interface with fictional job entries in Chinese](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/44-en.png)
 

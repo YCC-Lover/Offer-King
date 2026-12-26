@@ -1,6 +1,6 @@
 # Offer King 使用中心
 
-[官网](https://offer-king-careers.actualelephant1.chatgpt.site/) · [项目首页](../README.md) · [English](i18n/en/README.md) · [日本語](i18n/ja/README.md) · [한국어](i18n/ko/README.md)
+[官网](https://offerking.actualelephant1.chatgpt.site/) · [项目首页](../README.md) · [English](i18n/en/README.md) · [日本語](i18n/ja/README.md) · [한국어](i18n/ko/README.md)
 
 **当前候选试用版 2.9.0**　[Windows x64](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-Setup-2.9.0.exe) · [Android APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-android-trial.apk) · [下载与安全说明](DOWNLOAD.md)
 

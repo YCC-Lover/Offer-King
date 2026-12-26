@@ -6,13 +6,18 @@
 
 [ダウンロード・更新・照合](DOWNLOAD.md) · [AI の設定（任意）](AI-SETUP.md) · [フィードバック](../../../CONTRIBUTING.md)
 
+<p align="center">
+  <a href="https://offerking.actualelephant1.chatgpt.site/#download"><img src="../../images/60-offer-king-qr.png" width="180" height="180" alt="Offer King 公式サイトの QR コード"></a><br>
+  スキャンして公式サイトへ · <a href="https://offerking.actualelephant1.chatgpt.site/#download">スマホでダウンロード</a>
+</p>
+
 応募先、面接メモ、内定への返答期限を端末に保存します。アカウント登録や AI の設定は不要です。クラウド同期はありません。「設定・バックアップ」で表示言語を変更できます。スマートフォンでは「その他」から開きます。
 
 > Windows 版は未署名、APK は開発用署名です。Windows の実際の新規・上書きインストールとアンインストール、Android 実機での新規導入、更新、AI 設定の引き継ぎは未検証です。**更新前にバックアップを取り、先にアプリやデータを削除しないでください。**
 
 **[29 秒の操作デモをダウンロード（MP4）](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-Demo.mp4)**（音声なし・中国語字幕） · [更新通知](DOWNLOAD.md#updates)
 
-**[2.9 の変更点](https://offer-king-careers.actualelephant1.chatgpt.site/)**　紙のような白と墨色を基調に、選択中の日付や項目を朱色で示します。PC でもスマートフォンでも、ホームの上部で次の予定を確認できます。旧版はアンインストールせず、そのまま更新してください。ホームで日付を選ぶと、その日の予定が開きます。PC ではサイドバーを折りたたみ、小さな画面では必要なときだけ絞り込みを展開できます。2 件のオファーの比較と一覧表も切り替えられます。入力した記録は元の言語のままです。
+**[2.9 の変更点](https://offerking.actualelephant1.chatgpt.site/)**　紙のような白と墨色を基調に、選択中の日付や項目を朱色で示します。PC でもスマートフォンでも、ホームの上部で次の予定を確認できます。旧版はアンインストールせず、そのまま更新してください。ホームで日付を選ぶと、その日の予定が開きます。PC ではサイドバーを折りたたみ、小さな画面では必要なときだけ絞り込みを展開できます。2 件のオファーの比較と一覧表も切り替えられます。入力した記録は元の言語のままです。
 
 ![日本語のホーム画面。応募データは架空の中国語の例](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/45-ja.png)
 

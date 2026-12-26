@@ -6,7 +6,7 @@
 
 **每次投递，都有下一步。**
 
-[逛官网 · 求职特刊](https://offer-king-careers.actualelephant1.chatgpt.site/) · [用示例表格试一遍](https://offer-king-careers.actualelephant1.chatgpt.site/#quickstart) · [看新版截图](docs/images/README.md)
+[逛官网 · 求职特刊](https://offerking.actualelephant1.chatgpt.site/) · [用示例表格试一遍](https://offerking.actualelephant1.chatgpt.site/#quickstart) · [看新版截图](docs/images/README.md)
 
 [简体中文](README.md) · [English](docs/i18n/en/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md)
 
@@ -17,6 +17,11 @@
 [下载与校验](docs/DOWNLOAD.md#verify) · [保留数据升级](docs/DOWNLOAD.md#upgrade) · [更新提醒](docs/DOWNLOAD.md#notice)
 
 </div>
+
+<p align="center">
+  <a href="https://offerking.actualelephant1.chatgpt.site/#download"><img src="docs/images/60-offer-king-qr.png" width="180" height="180" alt="扫码打开 Offer King 官网，选择 Windows 或安卓试用版"></a><br>
+  扫码访问官网 · <a href="https://offerking.actualelephant1.chatgpt.site/#download">手机点此下载试用版</a>
+</p>
 
 面试通知散在聊天记录里，哪一场要先准备？把表格粘进来，点日期看当天的安排，面试后顺手约好下一次跟进。拿到多个 Offer，再把收入、房租和个人偏好放在一起比。
 

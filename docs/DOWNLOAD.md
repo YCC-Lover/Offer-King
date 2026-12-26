@@ -2,7 +2,7 @@
 
 [简体中文](DOWNLOAD.md) · [English](i18n/en/DOWNLOAD.md) · [日本語](i18n/ja/DOWNLOAD.md) · [한국어](i18n/ko/DOWNLOAD.md)
 
-[官网](https://offer-king-careers.actualelephant1.chatgpt.site/#download) · [项目首页](../README.md) · [第一次安装](#first) · [保留数据升级](#upgrade) · [检查更新](#notice) · [核对文件](#verify) · [AI 设置](AI-SETUP.md)
+[官网](https://offerking.actualelephant1.chatgpt.site/#download) · [项目首页](../README.md) · [第一次安装](#first) · [保留数据升级](#upgrade) · [检查更新](#notice) · [核对文件](#verify) · [AI 设置](AI-SETUP.md)
 
 **2026-12-26 · 候选试用版（Pre-release）**。无需登录 GitHub 或注册应用账号，不需要 Node、JDK 或 AI 密钥。一个设备选一个包。
 

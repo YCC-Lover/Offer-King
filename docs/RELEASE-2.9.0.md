@@ -1,6 +1,6 @@
 # Offer King 2.9.0 · 求职特刊
 
-2026-12-26 · **候选试用版（Pre-release）** · [官网导览](https://offer-king-careers.actualelephant1.chatgpt.site/) · [Windows x64](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-Setup-2.9.0.exe) · [安卓 APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-android-trial.apk) · [完整发布页](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0)
+2026-12-26 · **候选试用版（Pre-release）** · [官网导览](https://offerking.actualelephant1.chatgpt.site/) · [Windows x64](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-Setup-2.9.0.exe) · [安卓 APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-android-trial.apk) · [完整发布页](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0)
 
 > [!IMPORTANT]
 > 升级前请先[导出备份并确认原安装](DOWNLOAD.md#upgrade)。不要卸载或清空数据。Windows 真实安装和安卓真机还没有验收。Windows 安装器未正式签名，安卓沿用开发测试签名。
@@ -11,7 +11,7 @@
 
 - **首页有了新的阅读顺序。** 用朱橙标出今天和当前页，用黑底任务区展示下一件事与时间。点「准备与复盘」就能打开这次面试的清单。
 - **求职特刊的排版延伸到手机。** 新皇冠、奔跑插画、纸白底和墨色分隔线贯穿欢迎页、看板、日程与对比表。窄屏保留阶段选择和底栏入口，深色模式、字号调节和四语界面继续可用。
-- **下载前就能试一段流程。** 到[官网](https://offer-king-careers.actualelephant1.chatgpt.site/#tour)切换不同界面，复制[示例投递表](https://offer-king-careers.actualelephant1.chatgpt.site/#quickstart)，或[下载 29 秒演示](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-Demo.mp4)。视频带中文字幕，无声，使用虚构记录。[逐步操作](QUICKSTART.md#video) · [更多截图](images/README.md)。
+- **下载前就能试一段流程。** 到[官网](https://offerking.actualelephant1.chatgpt.site/#tour)切换不同界面，复制[示例投递表](https://offerking.actualelephant1.chatgpt.site/#quickstart)，或[下载 29 秒演示](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-Demo.mp4)。视频带中文字幕，无声，使用虚构记录。[逐步操作](QUICKSTART.md#video) · [更多截图](images/README.md)。
 
 ![深色模式的首页](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/43-dark.png)
 
