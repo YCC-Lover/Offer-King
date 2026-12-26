@@ -31,6 +31,7 @@
 | --- | --- |
 | Windows | 用同批解包程序做隔离测试。2.6.0、2.7.0、2.8.0 分别直接升至 2.9.0，合成记录、旧日记、附件路径、两套模拟加密配置保留，新增跟进后重启正常。 |
 | Android | 包名和开发测试证书与 2.8.0 一致，版本号提高。已核对 APK 的签名、资源和对齐；触控布局为浏览器模拟。 |
+| 公开下载与提醒 | 7 份发布文件均已匿名下载，与发布原件逐字节一致。[Windows 2.8.0 实测发现新版](images/59-update-from-280.png)。安卓原生解析器及支持提醒的旧版匹配规则也从公开发布列表识别到了适用的 APK。 |
 | 未验收 | Windows 安装向导的真实首装、覆盖、卸载；1.8.0 专项缺旧程序；安卓真机安装、升级、文件授权、外部浏览器交接及升级后密钥可用性。本次未发起真实付费 AI 请求。 |
 
 [核对校验值](DOWNLOAD.md#verify) · [完整试用验证记录](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/TEST-RESULTS.md) · [报告问题](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
