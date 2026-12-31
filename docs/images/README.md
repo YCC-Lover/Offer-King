@@ -10,6 +10,8 @@
 
 61 和 64 来自 2.9.1 生产前端的浏览器模拟，62 和 63 是 Windows 打包程序截图。仅含空白表单或独立环境中的虚构记录和模拟服务。不是安卓真机截图，也不证明服务商可用或免收费。参见[配置指南](../AI-SETUP.md)。
 
+[Windows 2.9.0 检测到 2.9.1 的界面](65-update-from-290.png)来自隔离测试目录中的 2.9.0 解包程序。它实际访问了 GitHub 公开更新列表。测试只核对发布页地址，不会自动下载或运行安装器。[如何检查更新](../DOWNLOAD.md#notice)
+
 ## 2.9.0 · 2026-12-26
 
 [下载 29 秒中文字幕操作演示](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-Demo.mp4) · [带时间点的操作指南](../QUICKSTART.md#video) · [返回项目首页](../../README.md)
