@@ -2,7 +2,7 @@
 
 [简体中文](../../../README.md) · [English](README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md)
 
-**[Windows x64](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-Setup-2.9.0.exe) · [Android trial APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-android-trial.apk) · [2.9.0 pre-release](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0)**
+**[Windows x64](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.1/Offer-King-Setup-2.9.1.exe) · [Android trial APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.1/Offer-King-2.9.1-android-trial.apk) · [2.9.1 pre-release](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.1)**
 
 [Install, upgrade & verify](DOWNLOAD.md) · [Optional AI setup](AI-SETUP.md) · [Send feedback](../../../CONTRIBUTING.md)
 
@@ -10,6 +10,8 @@
   <a href="https://offerking.actualelephant1.chatgpt.site/#download"><img src="../../images/60-offer-king-qr.png" width="180" height="180" alt="QR code for the Offer King website"></a><br>
   Scan to visit the website · <a href="https://offerking.actualelephant1.chatgpt.site/#download">Tap for downloads</a>
 </p>
+
+**New in 2.9.1:** Extract pasted job text with one key, add web search separately or use an existing model. Check which model handles each task before you save. [Choose an AI setup](AI-SETUP.md#text-only).
 
 Keep track of applications, interview notes and offer deadlines on your own device. No Offer King account, API key or cloud sync. Choose your language in **Settings & backup**. On a phone, start in the More menu.
 
@@ -38,6 +40,6 @@ Compare offers, rank companies or review risk before deciding. Payroll estimates
 
 <img src="https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/48-phone-schedule.png" width="255" alt="Phone schedule in Chinese with fictional records">
 
-[Full illustrated guide (Chinese)](../../QUICKSTART.md) · [Test limits](../../RELEASE-2.9.0.md#checks) · [Privacy (Chinese)](../../PRIVACY.md) · [Report a bug](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
+[Full illustrated guide (Chinese)](../../QUICKSTART.md) · [Test limits](../../RELEASE-2.9.1.md#checks) · [Privacy (Chinese)](../../PRIVACY.md) · [Report a bug](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
 
 This repository distributes guides and candidate builds. The **Source code** archives are not installers. Share the release link, not your backup or keys.

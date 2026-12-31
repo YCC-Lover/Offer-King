@@ -4,6 +4,15 @@
 
 这里记录面向使用者的变化与已知限制。每个版本的安装包和校验信息以对应发布页为准。
 
+## 2.9.1 候选试用版（Pre-release）· 2026-12-31
+
+[下载](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.1) · [AI 图解](docs/AI-SETUP.md) · [保留资料升级](docs/DOWNLOAD.md#upgrade) · [验证记录与限制](docs/RELEASE-2.9.1.md#checks)
+
+- **只用一把模型密钥提取招聘原文。** 无需先配搜索服务；联网调研与原文提取分别检查。已有兼容模型时可单独添加搜索。
+- **看清每项任务使用的模型。** 在四张卡片上核对原文提取、岗位联网、公司与风险调研的生效配置与缺项。保存前预览任务分配，可只把一个模型用于岗位。
+- **接入和排错更直接。** 提供服务模板、读取与筛选模型列表、手动填写模型 ID、单模型测试和官方配置入口。切换接口地址不会带走上一服务的密钥。
+- **保留原先的求职特刊界面。** 旧版的记录、附件关联和模型设置设计为沿用，无需迁移；升级前仍请备份。Windows 未正式签名、安卓为开发测试签名。未进行真实系统安装或安卓真机覆盖验收。
+
 ## 2.9.0 候选试用版（Pre-release）· 2026-12-26
 
 [官网与交互导览](https://offerking.actualelephant1.chatgpt.site/) · [下载 Windows / Android](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0) · [升级前必读](docs/DOWNLOAD.md#upgrade) · [验证边界](docs/RELEASE-2.9.0.md#checks)

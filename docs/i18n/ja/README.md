@@ -2,7 +2,7 @@
 
 [简体中文](../../../README.md) · [English](../en/README.md) · [日本語](README.md) · [한국어](../ko/README.md)
 
-**[Windows x64 版](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-Setup-2.9.0.exe) · [Android 試用 APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-android-trial.apk) · [2.9.0 リリース候補版](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0)**
+**[Windows x64 版](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.1/Offer-King-Setup-2.9.1.exe) · [Android 試用 APK](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.1/Offer-King-2.9.1-android-trial.apk) · [2.9.1 リリース候補版](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.1)**
 
 [ダウンロード・更新・照合](DOWNLOAD.md) · [AI の設定（任意）](AI-SETUP.md) · [フィードバック](../../../CONTRIBUTING.md)
 
@@ -10,6 +10,8 @@
   <a href="https://offerking.actualelephant1.chatgpt.site/#download"><img src="../../images/60-offer-king-qr.png" width="180" height="180" alt="Offer King 公式サイトの QR コード"></a><br>
   スキャンして公式サイトへ · <a href="https://offerking.actualelephant1.chatgpt.site/#download">スマホでダウンロード</a>
 </p>
+
+**2.9.1 の変更点：** 求人原文の抽出はキー1つで始められます。検索は後から追加でき、タスクごとに利用中のモデルを確認できます。[AI 設定の手順](AI-SETUP.md#text-only)
 
 応募先、面接メモ、内定への返答期限を端末に保存します。アカウント登録や AI の設定は不要です。クラウド同期はありません。「設定・バックアップ」で表示言語を変更できます。スマートフォンでは「その他」から開きます。
 
@@ -38,6 +40,6 @@
 
 <img src="https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/48-phone-schedule.png" width="255" alt="スマートフォンの予定画面（中国語）">
 
-[図解ガイド（中国語）](../../QUICKSTART.md) · [検証範囲](../../RELEASE-2.9.0.md#checks) · [プライバシー（中国語）](../../PRIVACY.md) · [不具合の報告](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
+[図解ガイド（中国語）](../../QUICKSTART.md) · [検証範囲](../../RELEASE-2.9.1.md#checks) · [プライバシー（中国語）](../../PRIVACY.md) · [不具合の報告](https://github.com/YCC-Lover/Offer-King/issues/new?template=bug_report.yml)
 
 このリポジトリはガイドと試用版の配布用です。Source code はインストーラーではありません。友人にはバックアップや鍵ではなく、配布ページのリンクを共有してください。

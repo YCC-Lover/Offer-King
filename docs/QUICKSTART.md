@@ -20,7 +20,7 @@
 
 ### 安装前先核对
 
-从[官方 2.9.0 发布页](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.0)选对应平台的 EXE 或 APK。[文件名、校验方法与安装边界](DOWNLOAD.md#verify)。这是候选试用版，Windows 未正式签名、安卓为测试签名，真实安装尚未验收。已用旧版？先看[保留记录升级](DOWNLOAD.md#upgrade)，不卸载、不清除数据。
+从[官方 2.9.1 发布页](https://github.com/YCC-Lover/Offer-King/releases/tag/v2.9.1)选对应平台的 EXE 或 APK。[文件名、校验方法与安装边界](DOWNLOAD.md#verify)。AI 可稍后在「设置与备份 → AI 调研」里[按场景配置](AI-SETUP.md#one-key)。这是候选试用版，Windows 未正式签名、安卓为测试签名，真实安装尚未验收。已用旧版？先看[保留记录升级](DOWNLOAD.md#upgrade)，不卸载、不清除数据。
 
 ![首次打开：从首页新增投递、批量录入或导入备份](https://raw.githubusercontent.com/YCC-Lover/Offer-King/0877c9561f5be47bbc9ad1d6fd8326109f28555f/docs/images/32-welcome.png)
 

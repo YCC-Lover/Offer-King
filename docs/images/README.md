@@ -4,6 +4,12 @@
 
 [官网二维码原图](60-offer-king-qr.png)（990 × 990）直接指向 [Offer King 官网](https://offerking.actualelephant1.chatgpt.site/)，扫码后可选择 Windows 或安卓试用版，不会自动下载安装包。
 
+## 2.9.1 · AI 配置增强
+
+[选择起步方式](61-ai-start.png) · [查看各项任务的生效模型](62-ai-tasks.png) · [选择服务模板](63-ai-models.png) · [手机单密钥表单](64-ai-mobile.png)
+
+61 和 64 来自 2.9.1 生产前端的浏览器模拟，62 和 63 是 Windows 打包程序截图。仅含空白表单或独立环境中的虚构记录和模拟服务。不是安卓真机截图，也不证明服务商可用或免收费。参见[配置指南](../AI-SETUP.md)。
+
 ## 2.9.0 · 2026-12-26
 
 [下载 29 秒中文字幕操作演示](https://github.com/YCC-Lover/Offer-King/releases/download/v2.9.0/Offer-King-2.9.0-Demo.mp4) · [带时间点的操作指南](../QUICKSTART.md#video) · [返回项目首页](../../README.md)
